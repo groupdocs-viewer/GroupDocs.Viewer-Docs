@@ -365,9 +365,9 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Specify a folder that stores custom fonts used in a PSD file.
-System.IO.Directory.CreateDirectory("custom_fonts_folder");
+System.IO.Directory.CreateDirectory("custom-fonts-folder");
 // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.
-var fontSource = new FolderFontSource("custom_fonts_folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
+var fontSource = new FolderFontSource("custom-fonts-folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
 FontSettings.SetFontSources(fontSource);
 
 using (var viewer = new Viewer("sample.psd"))
@@ -393,8 +393,8 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         ' Specify a folder that stores custom fonts used in a PSD file.
-        System.IO.Directory.CreateDirectory("custom_fonts_folder")
-        Dim fontSource = New FolderFontSource("custom_fonts_folder", SearchOption.AllFolders)
+        System.IO.Directory.CreateDirectory("custom-fonts-folder")
+        Dim fontSource = New FolderFontSource("custom-fonts-folder", SearchOption.AllFolders)
         FontSettings.SetFontSources(fontSource)
     
         Using viewer = New Viewer("sample.psd")

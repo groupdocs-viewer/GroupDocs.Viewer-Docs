@@ -204,7 +204,7 @@ using (Viewer viewer = new Viewer("sample.docx",viewerSettings))
 /// <summary>
 /// Writes log messages to a file.
 /// </summary>
-public class CustomLogger : ILogger
+internal class CustomLogger : ILogger
 {
     private readonly string _fileName;
 
@@ -303,7 +303,7 @@ Module Program
     ' <summary>
     ' Writes log messages to a file.
     ' </summary>
-    Public Class CustomLogger
+    Friend Class CustomLogger
         Implements ILogger
 
         Private ReadOnly _fileName As String
