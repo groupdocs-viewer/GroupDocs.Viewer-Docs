@@ -17,7 +17,7 @@
     "type": "text",
     "file": "cache-rendering-results.txt",
     "path": "developer-guide/caching-results/_index/CacheRenderingResults/cache-rendering-results.txt",
-    "preview": "Time taken on first call to View method 4465 (ms).\nTime taken on second call to View method 19 (ms).",
+    "preview": "Time taken on first call to View method 4270 (ms).\nTime taken on second call to View method 17 (ms).",
     "function": "CacheRenderingResults"
   },
   "get-used-fonts": {
