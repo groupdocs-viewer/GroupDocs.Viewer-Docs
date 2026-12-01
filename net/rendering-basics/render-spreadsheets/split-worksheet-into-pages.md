@@ -40,7 +40,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create PDF view options for rendering to PDF
-PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions viewOptions = new PdfViewOptions("render-worksheet-on-one-page.pdf");
 
 // Create spreadsheet options to render each worksheet to one page
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForOnePagePerSheet();
@@ -60,7 +60,7 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Create PDF view options for rendering to PDF
-Dim viewOptions As New PdfViewOptions("output.pdf")
+Dim viewOptions As New PdfViewOptions("render-worksheet-on-one-page.pdf")
 
 ' Create spreadsheet options to render each worksheet to one page
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForOnePagePerSheet()
@@ -77,11 +77,11 @@ End Using
 `products.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/products.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-worksheet-on-one-page.pdf" >}}  
 ```text
 Binary file (PDF, 73 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderWorksheetOnOnePage/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderWorksheetOnOnePage/render-worksheet-on-one-page.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -105,7 +105,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create PDF view options for rendering to PDF
-PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions viewOptions = new PdfViewOptions("split-worksheet-by-page-breaks.pdf");
 
 // Create spreadsheet options to split worksheet onto pages by page breaks
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForRenderingByPageBreaks();
@@ -125,7 +125,7 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Create PDF view options for rendering to PDF
-Dim viewOptions As New PdfViewOptions("output.pdf")
+Dim viewOptions As New PdfViewOptions("split-worksheet-by-page-breaks.pdf")
 
 ' Create spreadsheet options to split worksheet onto pages by page breaks
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForRenderingByPageBreaks()
@@ -142,11 +142,11 @@ End Using
 `products.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/products.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "split-worksheet-by-page-breaks.pdf" >}}  
 ```text
 Binary file (PDF, 75 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByPageBreaks/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByPageBreaks/split-worksheet-by-page-breaks.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -168,7 +168,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create PDF view options for rendering to PDF
-PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions viewOptions = new PdfViewOptions("render-only-print-area.pdf");
 
 // Create spreadsheet options to render a Print Area only
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForRenderingPrintArea();
@@ -188,7 +188,7 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Create PDF view options for rendering to PDF
-Dim viewOptions As New PdfViewOptions("output.pdf")
+Dim viewOptions As New PdfViewOptions("render-only-print-area.pdf")
 
 ' Create spreadsheet options to render a Print Area only
 viewOptions.SpreadsheetOptions = SpreadsheetOptions.ForRenderingPrintArea()
@@ -205,11 +205,11 @@ End Using
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-only-print-area.pdf" >}}  
 ```text
 Binary file (PDF, 54 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderOnlyPrintArea/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderOnlyPrintArea/render-only-print-area.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -296,7 +296,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create PDF view options for rendering to PDF
-PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions viewOptions = new PdfViewOptions("split-worksheet-by-rows.pdf");
 
 // Specify number of rows for every page
 int rowsPerPage = 15;
@@ -319,7 +319,7 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Create PDF view options for rendering to PDF
-Dim viewOptions As New PdfViewOptions("output.pdf")
+Dim viewOptions As New PdfViewOptions("split-worksheet-by-rows.pdf")
 
 ' Specify number of rows for every page
 Dim rowsPerPage As Int32 = 15
@@ -339,11 +339,11 @@ End Using
 `two-pages.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/two-pages.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "split-worksheet-by-rows.pdf" >}}  
 ```text
 Binary file (PDF, 41 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByRows/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByRows/split-worksheet-by-rows.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -363,7 +363,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create PDF view options for rendering to PDF
-PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions viewOptions = new PdfViewOptions("split-worksheet-by-rows-and-columns.pdf");
 
 // Specify number of rows and columns for every page
 int rowsPerPage = 15;
@@ -387,7 +387,7 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Create PDF view options for rendering to PDF
-Dim viewOptions As New PdfViewOptions("output.pdf")
+Dim viewOptions As New PdfViewOptions("split-worksheet-by-rows-and-columns.pdf")
 
 ' Specify number of rows and columns for every page
 Dim rowsPerPage As Int32 = 15
@@ -408,11 +408,11 @@ End Using
 `four-pages.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/four-pages.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "split-worksheet-by-rows-and-columns.pdf" >}}  
 ```text
 Binary file (PDF, 53 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByRowsAndColumns/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitWorksheetByRowsAndColumns/split-worksheet-by-rows-and-columns.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 

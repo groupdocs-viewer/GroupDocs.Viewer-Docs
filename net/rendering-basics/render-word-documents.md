@@ -55,7 +55,7 @@ using (var viewer = new Viewer("sample.docx"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-to-html_{0}.html");
     viewer.View(viewOptions);
 }
 ```
@@ -71,7 +71,7 @@ Module Program
         Using viewer = New Viewer("sample.docx")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-to-html_{0}.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -85,11 +85,11 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-to-html.zip" >}}  
 ```text
-page_1.html (228 KB)
-page_2.html (110 KB)
-page_3.html (142 KB)
-page_4.html (885 KB)
-page_5.html (86 KB)
+render-word-to-html_1.html (253 KB)
+render-word-to-html_2.html (110 KB)
+render-word-to-html_3.html (148 KB)
+render-word-to-html_4.html (1001 KB)
+render-word-to-html_5.html (86 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToHtml/render-word-to-html.zip)
 {{< /tab >}}
@@ -115,7 +115,7 @@ using (var viewer = new Viewer("sample.docx"))
     // Create an HTML file for each document page.
     // Specify the HTML file names and location of external resources.
     // {0} and {1} are replaced with the current page number and resource name, respectively.
-    var viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
+    var viewOptions = HtmlViewOptions.ForExternalResources("render-word-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
     viewer.View(viewOptions);
 }
 ```
@@ -132,7 +132,7 @@ Module Program
             ' Create an HTML file for each document page.
             ' Specify the HTML file names and location of external resources.
             ' {0} and {1} are replaced with the current page number and resource name, respectively.
-            Dim viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}")
+            Dim viewOptions = HtmlViewOptions.ForExternalResources("render-word-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -146,16 +146,16 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-to-html-external.zip" >}}  
 ```text
-page_1.html (2 KB)
 page_1/resource_1_f.woff (20 KB)
 page_1/resource_1_f1.woff (9 KB)
 page_1/resource_1_f2.woff (10 KB)
-page_1/resource_1_i.jpeg (126 KB)
+page_1/resource_1_i.jpeg (144 KB)
 page_1/resource_1_i.png (4 KB)
 page_1/resource_1_s.css (1 KB)
-page_2.html (9 KB)
 page_2/resource_2_f.woff (15 KB)
 page_2/resource_2_f1.woff (29 KB)
+page_2/resource_2_f2.woff (8 KB)
+page_2/resource_2_f3.woff (12 KB)
 [TRUNCATED] (35 files total)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToHtmlExternal/render-word-to-html-external.zip)
@@ -179,7 +179,7 @@ using (var viewer = new Viewer("sample.docx"))
 {
     // Create a PDF file for the document.
     // Specify the PDF file name.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-word-to-pdf.pdf");
     viewer.View(viewOptions);
 }
 ```
@@ -195,7 +195,7 @@ Module Program
         Using viewer = New Viewer("sample.docx")
             ' Create a PDF file for the document.
             ' Specify the PDF file name.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-word-to-pdf.pdf")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -207,11 +207,11 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-word-documents/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-word-to-pdf.pdf" >}}  
 ```text
 Binary file (PDF, 719 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToPdf/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToPdf/render-word-to-pdf.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -266,11 +266,11 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-to-png.zip" >}}  
 ```text
-output_1.png (276 KB)
-output_2.png (145 KB)
-output_3.png (105 KB)
-output_4.png (425 KB)
-output_5.png (88 KB)
+output_1.png (275 KB)
+output_2.png (130 KB)
+output_3.png (97 KB)
+output_4.png (414 KB)
+output_5.png (80 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToPng/render-word-to-png.zip)
 {{< /tab >}}
@@ -327,10 +327,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-to-jpg.zip" >}}  
 ```text
-output_1.jpg (75 KB)
+output_1.jpg (72 KB)
 output_2.jpg (91 KB)
 output_3.jpg (86 KB)
-output_4.jpg (91 KB)
+output_4.jpg (87 KB)
 output_5.jpg (62 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordToJpg/render-word-to-jpg.zip)
@@ -366,7 +366,7 @@ using (var viewer = new Viewer("sample.docx"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-with-margins_{0}.html");
     // Specify the size of page margins in points.
     viewOptions.WordProcessingOptions.TopMargin = 72;
     viewOptions.WordProcessingOptions.BottomMargin = 72;
@@ -387,7 +387,7 @@ Module Program
         Using viewer = New Viewer("sample.docx")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-with-margins_{0}.html")
             ' Specify the size of page margins in points.
             viewOptions.WordProcessingOptions.TopMargin = 72
             viewOptions.WordProcessingOptions.BottomMargin = 72
@@ -406,11 +406,11 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-with-margins.zip" >}}  
 ```text
-page_1.html (228 KB)
-page_2.html (110 KB)
-page_3.html (142 KB)
-page_4.html (885 KB)
-page_5.html (86 KB)
+render-word-with-margins_1.html (253 KB)
+render-word-with-margins_2.html (110 KB)
+render-word-with-margins_3.html (148 KB)
+render-word-with-margins_4.html (1001 KB)
+render-word-with-margins_5.html (86 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithMargins/render-word-with-margins.zip)
 {{< /tab >}}
@@ -437,7 +437,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("with_tracked_changes.docx"))
 {
     // Convert the document to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-word-with-tracked-changes.pdf");
     // Enable tracked changes rendering.
     viewOptions.WordProcessingOptions.RenderTrackedChanges = true;
     viewer.View(viewOptions);
@@ -454,7 +454,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("with_tracked_changes.docx")
             ' Convert the document to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-word-with-tracked-changes.pdf")
             ' Enable tracked changes rendering.
             viewOptions.WordProcessingOptions.RenderTrackedChanges = True
             viewer.View(viewOptions)
@@ -468,11 +468,11 @@ End Module
 `with_tracked_changes.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-word-documents/with_tracked_changes.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-word-with-tracked-changes.pdf" >}}  
 ```text
 Binary file (PDF, 64 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithTrackedChanges/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithTrackedChanges/render-word-with-tracked-changes.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -492,7 +492,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("with_comment.docx"))
 {
     // Convert the document to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-word-with-comments.pdf");
     // Enable comments rendering.
     viewOptions.RenderComments = true;
     viewer.View(viewOptions);
@@ -509,7 +509,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("with_comment.docx")
             ' Convert the document to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-word-with-comments.pdf")
             ' Enable comments rendering.
             viewOptions.RenderComments = True
             viewer.View(viewOptions)
@@ -523,11 +523,11 @@ End Module
 `with_comment.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-word-documents/with_comment.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-word-with-comments.pdf" >}}  
 ```text
-Binary file (PDF, 68 KB)
+Binary file (PDF, 70 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithComments/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithComments/render-word-with-comments.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -547,7 +547,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("handbook.docx"))
 {
     // Convert the document to HTML.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-unlink-toc_{0}.html");
     // Unlink table of contents.
     viewOptions.WordProcessingOptions.UnlinkTableOfContents = true;
     viewer.View(viewOptions);
@@ -564,7 +564,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("handbook.docx")
             ' Convert the document to HTML.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-unlink-toc_{0}.html")
             ' Unlink table of contents.
             viewOptions.WordProcessingOptions.UnlinkTableOfContents = True
             viewer.View(viewOptions)
@@ -580,10 +580,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-word-unlink-toc.zip" >}}  
 ```text
-p_1.html (67 KB)
-p_2.html (79 KB)
-p_3.html (76 KB)
-p_4.html (85 KB)
+render-word-unlink-toc_1.html (68 KB)
+render-word-unlink-toc_2.html (79 KB)
+render-word-unlink-toc_3.html (76 KB)
+render-word-unlink-toc_4.html (85 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordUnlinkToc/render-word-unlink-toc.zip)
 {{< /tab >}}
@@ -602,10 +602,10 @@ using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
 
-HtmlViewOptions htmlViewOptions = HtmlViewOptions.ForEmbeddedResources();
+HtmlViewOptions htmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-without-updating-fields_{0}.html");
 htmlViewOptions.WordProcessingOptions.UpdateFields = false;
 
-PdfViewOptions pdfViewOptions = new PdfViewOptions("output.pdf");
+PdfViewOptions pdfViewOptions = new PdfViewOptions("render-word-without-updating-fields.pdf");
 pdfViewOptions.WordProcessingOptions.UpdateFields = false;
 
 using (var viewer = new Viewer("handbook.docx"))
@@ -621,10 +621,10 @@ Imports GroupDocs.Viewer
 Imports GroupDocs.Viewer.Options
 ' ...
 
-Dim htmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+Dim htmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-without-updating-fields_{0}.html")
 htmlViewOptions.WordProcessingOptions.UpdateFields = False
 
-Dim pdfViewOptions = New PdfViewOptions("output.pdf")
+Dim pdfViewOptions = New PdfViewOptions("render-word-without-updating-fields.pdf")
 pdfViewOptions.WordProcessingOptions.UpdateFields = False
 
 Using viewer = New Viewer("handbook.docx")	
@@ -640,11 +640,11 @@ End Using
 {{< /tab >}}
 {{< tab "render-word-without-updating-fields.zip" >}}  
 ```text
-output.pdf (80 KB)
-p_1.html (68 KB)
-p_2.html (79 KB)
-p_3.html (76 KB)
-p_4.html (85 KB)
+render-word-without-updating-fields.pdf (80 KB)
+render-word-without-updating-fields_1.html (68 KB)
+render-word-without-updating-fields_2.html (79 KB)
+render-word-without-updating-fields_3.html (76 KB)
+render-word-without-updating-fields_4.html (85 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithoutUpdatingFields/render-word-without-updating-fields.zip)
 {{< /tab >}}
@@ -759,16 +759,16 @@ End Using
 {{< /tab >}}
 {{< tab "render-word-with-dpi.zip" >}}  
 ```text
-p_1.jpg (99 KB)
-p_1.png (596 KB)
-p_2.jpg (126 KB)
-p_2.png (164 KB)
-p_3.jpg (102 KB)
-p_3.png (129 KB)
+p_1.jpg (97 KB)
+p_1.png (858 KB)
+p_2.jpg (133 KB)
+p_2.png (102 KB)
+p_3.jpg (116 KB)
+p_3.png (87 KB)
 p_4.jpg (127 KB)
-p_4.png (937 KB)
-p_5.jpg (76 KB)
-p_5.png (100 KB)
+p_4.png (1376 KB)
+p_5.jpg (85 KB)
+p_5.png (64 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithDpi/render-word-with-dpi.zip)
 {{< /tab >}}
@@ -793,10 +793,10 @@ using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
 
-PdfViewOptions pdfOpt = new PdfViewOptions();
+PdfViewOptions pdfOpt = new PdfViewOptions("render-word-with-page-numbers.pdf");
 pdfOpt.WordProcessingOptions.PageNumberLocation = WordsPageNumberLocation.TopLeft;
 
-HtmlViewOptions htmlEmbeddedOpt = HtmlViewOptions.ForEmbeddedResources();
+HtmlViewOptions htmlEmbeddedOpt = HtmlViewOptions.ForEmbeddedResources("render-word-with-page-numbers_{0}.html");
 htmlEmbeddedOpt.WordProcessingOptions.PageNumberLocation = WordsPageNumberLocation.BottomCenter;
 
 using (Viewer viewer = new Viewer("sample.docx"))
@@ -812,10 +812,10 @@ Imports GroupDocs.Viewer
 Imports GroupDocs.Viewer.Options
 ' ...
 
-Dim pdfOpt As New PdfViewOptions()
+Dim pdfOpt As New PdfViewOptions("render-word-with-page-numbers.pdf")
 pdfOpt.WordProcessingOptions.PageNumberLocation = WordsPageNumberLocation.TopLeft
 
-Dim htmlEmbeddedOpt As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+Dim htmlEmbeddedOpt As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-word-with-page-numbers_{0}.html")
 htmlEmbeddedOpt.WordProcessingOptions.PageNumberLocation = WordsPageNumberLocation.BottomCenter
 
 Using viewer As New Viewer("sample.docx")
@@ -831,12 +831,12 @@ End Using
 {{< /tab >}}
 {{< tab "render-word-with-page-numbers.zip" >}}  
 ```text
-output.pdf (719 KB)
-p_1.html (226 KB)
-p_2.html (108 KB)
-p_3.html (141 KB)
-p_4.html (884 KB)
-p_5.html (86 KB)
+render-word-with-page-numbers.pdf (719 KB)
+render-word-with-page-numbers_1.html (250 KB)
+render-word-with-page-numbers_2.html (108 KB)
+render-word-with-page-numbers_3.html (146 KB)
+render-word-with-page-numbers_4.html (1001 KB)
+render-word-with-page-numbers_5.html (86 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-word-documents/RenderWordWithPageNumbers/render-word-with-page-numbers.zip)
 {{< /tab >}}

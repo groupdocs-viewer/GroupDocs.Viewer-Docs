@@ -34,7 +34,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create logger and specify the output file.
-FileLogger fileLogger = new FileLogger("output.log");
+FileLogger fileLogger = new FileLogger("write-logs-to-file.log");
 
 // Create ViewerSettings and specify FileLogger.
 ViewerSettings viewerSettings = new ViewerSettings(fileLogger);
@@ -42,7 +42,7 @@ ViewerSettings viewerSettings = new ViewerSettings(fileLogger);
 // Render a document.
 using (Viewer viewer = new Viewer("sample.docx",viewerSettings))
 {
-    ViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("result.html");
+    ViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("write-logs-to-file.html");
     viewer.View(viewOptions);
 }
 ```
@@ -57,14 +57,14 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         ' Create logger and specify the output file.
-        Dim fileLogger As FileLogger = New FileLogger("output.log")
+        Dim fileLogger As FileLogger = New FileLogger("write-logs-to-file.log")
     
         ' Create ViewerSettings and specify FileLogger.
         Dim viewerSettings As ViewerSettings = New ViewerSettings(fileLogger)
     
         ' Render a document.
         Using viewer As Viewer = New Viewer("sample.docx", viewerSettings)
-            Dim viewOptions As ViewOptions = HtmlViewOptions.ForEmbeddedResources("result.html")
+            Dim viewOptions As ViewOptions = HtmlViewOptions.ForEmbeddedResources("write-logs-to-file.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -76,7 +76,7 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.log" >}}  
+{{< tab "write-logs-to-file.log" >}}  
 ```text
 [TRACE] Rendering into HTML with embedded resources.
 [TRACE] Detecting file type by extension.
@@ -90,7 +90,7 @@ End Module
 [TRACE] Page 2 conversion completed.
 [TRUNCATED]
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToFile/output.log)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToFile/write-logs-to-file.log)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -204,7 +204,7 @@ using (Viewer viewer = new Viewer("sample.docx",viewerSettings))
 /// <summary>
 /// Writes log messages to a file.
 /// </summary>
-public class CustomLogger : ILogger
+internal class CustomLogger : ILogger
 {
     private readonly string _fileName;
 
@@ -303,7 +303,7 @@ Module Program
     ' <summary>
     ' Writes log messages to a file.
     ' </summary>
-    Public Class CustomLogger
+    Friend Class CustomLogger
         Implements ILogger
 
         Private ReadOnly _fileName As String

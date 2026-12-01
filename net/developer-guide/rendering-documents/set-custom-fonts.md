@@ -23,7 +23,7 @@ The substitution happens silently while the document is rendered (when [`Viewer.
 
 If you know that a document uses a font that is not installed on the target machine, and you have the font file, add a **font source** before you call [`Viewer.View()`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer/viewer/view/#view). A font source is a folder with one or more fonts, represented by the [`FolderFontSource`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/folderfontsource/) class. The [`FontSettings.SetFontSources()`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/fontsettings/setfontsources/) method adds font sources to GroupDocs.Viewer.
 
-The following code snippet demonstrates this. The presentation `harvest-launch.pptx` sets its text in Lobster, a font that most machines do not have and that the file does not embed. The font file, `Lobster-Regular.ttf`, is in the `custom_fonts` folder next to the code. An instance of the [`FolderFontSource`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/folderfontsource/) class points to this folder and is passed to the [`FontSettings`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/fontsettings/) static class, and then the presentation is rendered to HTML. As a result, the output HTML uses Lobster; without the font source, GroupDocs.Viewer would substitute another font.
+The following code snippet demonstrates this. The presentation `harvest-launch.pptx` sets its text in Lobster, a font that most machines do not have and that the file does not embed. The font file, `Lobster-Regular.ttf`, sits next to the code. An instance of the [`FolderFontSource`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/folderfontsource/) class points at that folder and is passed to the [`FontSettings`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.fonts/fontsettings/) static class, and then the presentation is rendered to HTML. As a result, the output HTML uses Lobster; without the font source, GroupDocs.Viewer would substitute another font.
 
 {{< tabs "set-custom-fonts">}}
 {{< tab "C#" >}}
@@ -33,10 +33,10 @@ using GroupDocs.Viewer.Options;
 using GroupDocs.Viewer.Fonts;
 // ...
 
-// Specify the font source: the custom_fonts folder holds Lobster-Regular.ttf.
+// Specify the font source: Lobster-Regular.ttf sits next to this code.
 // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.
 FolderFontSource fontSource =
-    new FolderFontSource("custom_fonts", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly);
+    new FolderFontSource(".", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly);
 FontSettings.SetFontSources(fontSource);
 
 using (Viewer viewer = new Viewer("harvest-launch.pptx"))
@@ -56,8 +56,8 @@ Imports GroupDocs.Viewer.Fonts
 
 Module Program
     Sub Main(args As String())
-        ' Specify the font source: the custom_fonts folder holds Lobster-Regular.ttf.
-        Dim fontSource As FolderFontSource = New FolderFontSource("custom_fonts", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly)
+        ' Specify the font source: Lobster-Regular.ttf sits next to this code.
+        Dim fontSource As FolderFontSource = New FolderFontSource(".", GroupDocs.Viewer.Fonts.SearchOption.TopFolderOnly)
         FontSettings.SetFontSources(fontSource)
     
         Using viewer As Viewer = New Viewer("harvest-launch.pptx")
@@ -76,7 +76,7 @@ End Module
 {{< /tab >}}
 {{< tab "Lobster-Regular.ttf" >}}
 {{< tab-text >}}
-`Lobster-Regular.ttf` is the font the example loads from the `custom_fonts` folder. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/set-custom-fonts/custom_fonts/Lobster-Regular.ttf) to download it. Lobster is by The Lobster Project Authors and is licensed under the [SIL Open Font License 1.1](/viewer/net/_sample_files/developer-guide/rendering-documents/set-custom-fonts/custom_fonts/OFL.txt).
+`Lobster-Regular.ttf` is the font the example loads from the folder next to the code. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/set-custom-fonts/Lobster-Regular.ttf) to download it. Lobster is by The Lobster Project Authors and is licensed under the [SIL Open Font License 1.1](/viewer/net/_sample_files/developer-guide/rendering-documents/set-custom-fonts/OFL.txt).
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "set-custom-fonts.zip" >}}  
