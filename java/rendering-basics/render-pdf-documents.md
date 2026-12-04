@@ -95,6 +95,52 @@ The following image demonstrates PDF document rendered HTML with fixed layout:
 
 ![Create HTML with fixed layout](/viewer/java/images/rendering-basics/render-pdf-documents/render-pdf-to-html-with-fixed-layout.png)
 
+### Create HTML with fluid layout
+
+When rendering to HTML with fluid layout HTML document doesn't have a fixed size. In case you resize a browser window the document content tries to fit into it. To create HTML with fluid layout set [PdfOptions.setFixedLayout](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/pdfoptions/#setFixedLayout-boolean-) method to `false`.
+
+{{< tabs "render-pdf-fluid-layout">}}
+{{< tab "Java" >}}
+```java
+import com.groupdocs.viewer.Viewer;
+import com.groupdocs.viewer.options.HtmlViewOptions;
+// ...
+
+try (Viewer viewer = new Viewer("sample.pdf")) {
+    // Create an HTML file for each PDF page.
+    // {0} is replaced with the current page number in the file name.
+    HtmlViewOptions viewOptions = HtmlViewOptions.forEmbeddedResources("page_{0}.html");
+    // Disable fixed layout.
+    viewOptions.getPdfOptions().setFixedLayout(false);
+    viewer.view(viewOptions);
+}
+```
+{{< /tab >}}
+{{< tab "sample.pdf" >}}
+{{< tab-text >}}
+`sample.pdf` is the sample file used in this example. Click [here](/viewer/java/_sample_files/rendering-basics/render-pdf-documents/sample.pdf) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "render-pdf-fluid-layout.zip" >}}  
+```text
+page_1.html (45 KB)
+page_2.html (52 KB)
+page_3.html (57 KB)
+page_4.html (63 KB)
+```
+[Download full output](/viewer/java/_output_files/rendering-basics/render-pdf-documents/RenderPdfFluidLayout/render-pdf-fluid-layout.zip)
+{{< /tab >}}
+{{< /tabs >}}
+
+{{< alert style="info" >}}
+
+When rendering PDF and EPUB documents to HTML with a fluid layout all the graphic content such as images are ignored.
+
+{{< /alert >}}
+
+The following image demonstrates the result:
+
+![Create HTML with fluid layout](/viewer/java/images/rendering-basics/render-pdf-documents/render-pdf-to-html-with-fluid-layout.png)
 
 ### Adjust image quality in the output HTML file
 

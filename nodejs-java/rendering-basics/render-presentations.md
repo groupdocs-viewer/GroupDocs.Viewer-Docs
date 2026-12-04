@@ -102,6 +102,70 @@ The image below demonstrates the result. External resources are placed in a sepa
 
 ![Place HTML resources in a separate folder](/viewer/nodejs-java/images/rendering-basics/render-presentations/render-to-html-external-resources.png)
 
+### Generate pure HTML/CSS markup
+
+Before [version 24.10](https://releases.groupdocs.com/viewer/java/release-notes/2024/groupdocs-viewer-for-java-24-10-release-notes/), GroupDocs.Viewer for Node.js via Java was able to render presentations to HTML in only one mode, which is heavily based on SVG images. Actually, the whole slide is converted to a single vector image in [SVG format](https://docs.fileformat.com/page-description-language/svg/), and the HTML here is served only as a wrapper around a SVG element. This mode has an undeniable advantage of 100% accurate reproduction of the original presentation. In other words, what you see in MS PowerPoint when opening a presentation, this is exactly what you see in the web-browser after opening the same presentation in GroupDocs.Viewer. This is possible because GroupDocs.Viewer scans the original presentation document and reproduces it by drawing every tiny element, every pixel on a SVG canvas while preserving the position, shape and orientation.
+
+But because of its SVG-based nature this mode also has the disadvantages — the SVG markup is too complex, full-text search may not work as expected, and, actually, this is not the “real” HTML- and CSS-markup. So if you want to implement something like modification or post-processing the document after obtaining it from GroupDocs.Viewer, you may encounter troubles, because standard tools like HTML parsers or CSS queries usually are not working with SVG markup.
+
+That’s why we represent the new HTML conversion mode for the Presentations — pure HTML/CSS mode. In this mode no SVG images are generated at all, only pure HTML and CSS markup.
+
+By default this mode is disabled, and the existing SVG-based mode is activated. For enabling the new pure HTML/CSS conversion mode, please set the boolean flag [`setRenderToPureHtml`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/presentationoptions/#setRenderToPureHtml-boolean-) to `true` in the [`PresentationOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/presentationoptions) of the [`HtmlViewOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions) class.
+
+Code example below shows converting the same presentation file to the pure HTML/CSS markup in two variations — with embedded and external resources:
+
+{{< tabs "render-presentation-pure-html">}}
+{{< tab "JavaScript" >}}
+```js
+import { Viewer, HtmlViewOptions } from '@groupdocs/groupdocs.viewer';
+
+const inputPresentationPath = "sample.pptx"
+
+// preparing HTML options for embedded and external resources
+const embeddedOptions = HtmlViewOptions.forEmbeddedResources("render-presentation-pure-html/slide_{0}_embedded.html")
+const externalOptions = HtmlViewOptions.forExternalResources("render-presentation-pure-html/slide_{0}.html", "render-presentation-pure-html/slide_{0}_{1}", "render-presentation-pure-html/slide_{0}_{1}")
+// enabling the pure HTML/CSS mode for both options
+embeddedOptions.getPresentationOptions().setRenderToPureHtml(true)
+externalOptions.getPresentationOptions().setRenderToPureHtml(true)
+
+const viewer = new Viewer(inputPresentationPath)
+viewer.view(embeddedOptions)
+viewer.view(externalOptions)
+```
+{{< /tab >}}
+{{< tab "sample.pptx" >}}
+{{< tab-text >}}
+`sample.pptx` is the sample file used in this example. Click [here](/viewer/nodejs-java/_sample_files/rendering-basics/render-presentations/sample.pptx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "render-presentation-pure-html.zip" >}}  
+```text
+slide_1.html (21 KB)
+slide_1_embedded.html (158 KB)
+slide_1_i.jpeg (98 KB)
+slide_1_i.png (5 KB)
+slide_2.html (25 KB)
+slide_2_embedded.html (25 KB)
+slide_3.html (43 KB)
+slide_3_embedded.html (43 KB)
+slide_4.html (39 KB)
+slide_4_embedded.html (39 KB)
+[TRUNCATED] (14 files total)
+```
+[Download full output](/viewer/nodejs-java/_output_files/rendering-basics/render-presentations/RenderPresentationPureHtml/render-presentation-pure-html.zip)
+{{< /tab >}}
+{{< /tabs >}}
+
+Need to mention that this new pure HTML/CSS mode also has the next limitations and disadvantages:
+
+1. Its fidelity is generally worse compared to the original SVG-based mode, especially on presentations with complex slides layout and sophisticated text formatting.
+2. For this moment rendering comments and notes are not supported, so the [`setRenderComments`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/baseviewoptions/#setRenderComments-boolean-) and [`setRenderNotes`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/baseviewoptions/#setRenderNotes-boolean-) methods of the [`HtmlViewOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions) class are ignored.
+3. [`setResolution`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/presentationoptions/#setResolution-com.groupdocs.viewer.options.Resolution-) method of the [`PresentationOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/presentationoptions) class is also not supported for this moment, the images are exported to the output HTML document in their original resolution.
+4. [`setRenderToSinglePage`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions/#setRenderToSinglePage-boolean-) boolean method of the [`HtmlViewOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions) class is not supported too, so every slide of the presentation will be saved to the distinct HTML document.
+5. [`setRenderResponsive`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions/#setRenderResponsive-boolean-) boolean method of [`HtmlViewOptions`](https://reference.groupdocs.com/viewer/nodejs-java/com.groupdocs.viewer.options/htmlviewoptions) class belongs to the existing SVG-based conversion mode, so its value is ignored while converting in pure HTML/CSS mode, — HTML- and CSS-markup are already 100% responsive.
+
+We plan to add support for most of these missing features in the near future by constantly improving this new pure HTML/CSS converter, adding new features and fixing bugs.
+
 ## Render presentations as PDF
 
 Create a [PdfViewOptions](#) class instance and pass it to the [Viewer.view](#) method to convert a presentation file to PDF. The `PdfViewOptions` class properties allow you to control the conversion process. For instance, you can protect the output PDF file, reorder its pages, and specify the quality of document images. Refer to the following documentation section for details: [Rendering to PDF]({{< ref "viewer/nodejs-java/developer-guide/rendering-documents/rendering-to-pdf/_index.md" >}}).

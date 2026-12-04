@@ -171,3 +171,85 @@ viewer.view(viewOptions)
 {{< /tab-text >}}
 {{< /tab >}}
 {{< /tabs >}}
+
+## Specify rendering options
+
+GroupDocs.Viewer supports the [WebDocumentOptions](#) class that allows you to specify different options for rendering web files. To access these options, use the [getWebDocumentOptions](#) method for one of the following classes (depending on the output file format):
+
+* [HtmlViewOptions](#) 
+* [PdfViewOptions](#)
+* [PngViewOptions](#)
+* [JpgViewOptions](#)
+
+### Adjust page margins
+
+Use the following methods to specify the size of page margins in the output files when you convert your web documents to HTML, PDF, and image formats: 
+
+* [WebDocumentOptions.setTopMargin](#)---Specifies the distance (in points) between the top edge of the page and the top boundary of the body text. The default value is 72 points.
+* [WebDocumentOptions.setBottomMargin](#)---Specifies the distance (in points) between the bottom edge of the page and the bottom boundary of the body text. The default value is 72 points.
+* [WebDocumentOptions.setLeftMargin](#)---Specifies the distance (in points) between the left edge of the page and the left boundary of the body text. The default value is 5 points.
+* [WebDocumentOptions.setRightMargin](#)---Specifies the distance (in points) between the right edge of the page and the right boundary of the body text. The default value is 5 points.
+
+The example below converts a web document to PDF and specifies page margins for the output file. 
+
+{{< tabs "render-web-with-margins">}}
+{{< tab "JavaScript" >}}
+```js
+import { Viewer, PdfViewOptions } from '@groupdocs/groupdocs.viewer'
+import java from 'java'
+
+const viewer = new Viewer("groupdocs-documentation.mhtml")
+// Convert the document to PDF.
+const viewOptions = PdfViewOptions("output.pdf")
+// Specify the size of page margins in points.
+viewOptions.getWebDocumentOptions().setLeftMargin(java.newDouble(40.0))
+viewOptions.getWebDocumentOptions().setRightMargin(java.newDouble(40.0))
+viewOptions.getWebDocumentOptions().setTopMargin(java.newDouble(40.0))
+viewOptions.getWebDocumentOptions().setBottomMargin(java.newDouble(40.0))
+viewer.view(viewOptions)
+```
+{{< /tab >}}
+{{< tab "groupdocs-documentation.mhtml" >}}
+{{< tab-text >}}
+`groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/nodejs-java/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "output.pdf" >}}  
+```text
+Binary file (PDF, 46 KB)
+```
+[Download full output](/viewer/nodejs-java/_output_files/rendering-basics/render-web-documents/RenderWebWithMargins/output.pdf)
+{{< /tab >}}
+{{< /tabs >}}
+
+### Set the output page size
+
+GroupDocs.Viewer allows you to specify page size for the output file when you convert your web document to another format. Assign a [PageSize](#) enumeration member to the [WebDocumentOptions.setPageSize](#) method to select one of the predefined page sizes (Letter, Ledger, A0, A1, A2, A3, or A4).
+
+The following example specifies page size for the output PDF file:
+
+{{< tabs "render-web-with-page-size">}}
+{{< tab "JavaScript" >}}
+```js
+import { Viewer, PdfViewOptions, PageSize } from '@groupdocs/groupdocs.viewer'
+
+const viewer = new Viewer("groupdocs-documentation.mhtml")
+// Convert the document to PDF.
+const viewOptions = PdfViewOptions("output.pdf")
+// Specify the page size.
+viewOptions.getWebDocumentOptions().setPageSize(PageSize.A3)
+viewer.view(viewOptions)
+```
+{{< /tab >}}
+{{< tab "groupdocs-documentation.mhtml" >}}
+{{< tab-text >}}
+`groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/nodejs-java/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "output.pdf" >}}  
+```text
+Binary file (PDF, 46 KB)
+```
+[Download full output](/viewer/nodejs-java/_output_files/rendering-basics/render-web-documents/RenderWebWithPageSize/output.pdf)
+{{< /tab >}}
+{{< /tabs >}}

@@ -13,10 +13,10 @@ AddLibInfoScript: True
 <img src="/logo/128x128/groupdocs-viewer-java.png" alt="groupdocs-viewer-java-home" align="left" style="width:110px; margin: 0 30px 30px 0"/>
 
 <dt class="flex flex-wrap align-center gdoc-props__meta">
-    <a href='https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-viewer/24.6/' class="release-version-link">
+    <a href='https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-viewer/26.12/' class="release-version-link">
         <span class="gdoc-props__tag tip">Latest version
-            <i class="release-version-number">24.6</i>
-            <i class="release-version-month">(June 2024)</i>
+            <i class="release-version-number">26.12</i>
+            <i class="release-version-month">(December 2026)</i>
         </span>
     </a>
 </dt>

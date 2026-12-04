@@ -162,6 +162,94 @@ try (Viewer viewer = new Viewer("sample.chm")) {
 {{< /tab >}}
 {{< /tabs >}}
 
+## Specify rendering options
+
+GroupDocs.Viewer supports the [WebDocumentOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions) class that allows you to specify different options for rendering web files. To access these options, use the [getWebDocumentOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/baseviewoptions/#getWebDocumentOptions--) method for one of the following classes (depending on the output file format):
+
+* [HtmlViewOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/htmlviewoptions) 
+* [PdfViewOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/pdfviewoptions)
+* [PngViewOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/pngviewoptions)
+* [JpgViewOptions](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/jpgviewoptions)
+
+### Adjust page margins
+
+Use the following methods to specify the size of page margins in the output files when you convert your web documents to HTML, PDF, and image formats: 
+
+* [WebDocumentOptions.setTopMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions/#setTopMargin-double-)---Specifies the distance (in points) between the top edge of the page and the top boundary of the body text. The default value is 72 points.
+* [WebDocumentOptions.setBottomMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions/#setBottomMargin-double-)---Specifies the distance (in points) between the bottom edge of the page and the bottom boundary of the body text. The default value is 72 points.
+* [WebDocumentOptions.setLeftMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions/#setLeftMargin-double-)---Specifies the distance (in points) between the left edge of the page and the left boundary of the body text. The default value is 5 points.
+* [WebDocumentOptions.setRightMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions/#setRightMargin-double-)---Specifies the distance (in points) between the right edge of the page and the right boundary of the body text. The default value is 5 points.
+
+The example below converts a web document to PDF and specifies page margins for the output file. 
+
+{{< tabs "render-web-with-margins">}}
+{{< tab "Java" >}}
+```java
+import com.groupdocs.viewer.Viewer;
+import com.groupdocs.viewer.options.PdfViewOptions;
+// ...
+
+try (Viewer viewer = new Viewer("groupdocs-documentation.mhtml")) {
+    // Convert the document to PDF.
+    PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+    // Specify the size of page margins in points.
+    viewOptions.getWebDocumentOptions().setLeftMargin(40);
+    viewOptions.getWebDocumentOptions().setRightMargin(40);
+    viewOptions.getWebDocumentOptions().setTopMargin(40);
+    viewOptions.getWebDocumentOptions().setBottomMargin(40);
+    viewer.view(viewOptions);
+}
+```
+{{< /tab >}}
+{{< tab "groupdocs-documentation.mhtml" >}}
+{{< tab-text >}}
+`groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/java/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "output.pdf" >}}  
+```text
+Binary file (PDF, 46 KB)
+```
+[Download full output](/viewer/java/_output_files/rendering-basics/render-web-documents/RenderWebWithMargins/output.pdf)
+{{< /tab >}}
+{{< /tabs >}}
+
+### Set the output page size
+
+GroupDocs.Viewer allows you to specify page size for the output file when you convert your web document to another format. Assign a [PageSize](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/pagesize) enumeration member to the [WebDocumentOptions.setPageSize](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/webdocumentoptions/#setPageSize-com.groupdocs.viewer.options.PageSize-) method to select one of the predefined page sizes (Letter, Ledger, A0, A1, A2, A3, or A4).
+
+The following example specifies page size for the output PDF file:
+
+{{< tabs "render-web-with-page-size">}}
+{{< tab "Java" >}}
+```java
+import com.groupdocs.viewer.Viewer;
+import com.groupdocs.viewer.options.PageSize;
+import com.groupdocs.viewer.options.PdfViewOptions;
+// ...
+
+try (Viewer viewer = new Viewer("groupdocs-documentation.mhtml")) {
+    // Convert the document to PDF.
+    PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+    // Specify the page size.
+    viewOptions.getWebDocumentOptions().setPageSize(PageSize.A3);
+    viewer.view(viewOptions);
+}
+```
+{{< /tab >}}
+{{< tab "groupdocs-documentation.mhtml" >}}
+{{< tab-text >}}
+`groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/java/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "output.pdf" >}}  
+```text
+Binary file (PDF, 46 KB)
+```
+[Download full output](/viewer/java/_output_files/rendering-basics/render-web-documents/RenderWebWithPageSize/output.pdf)
+{{< /tab >}}
+{{< /tabs >}}
+
 ## Web documents rendering demo
 
 The [View HTML files online](https://products.groupdocs.app/viewer/html) app is available to test and preview rendering output for HTML and other document formats.

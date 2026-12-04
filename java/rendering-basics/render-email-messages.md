@@ -269,6 +269,53 @@ The following image illustrates the result:
 
 ![Custom date-time format](/viewer/java/images/rendering-basics/render-email-messages/custom-date-time-format.png)
 
+## Get mail message metadata before rendering
+
+Sometimes it is necessary to know some metadata of the email message, loaded to the [`Viewer`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer/viewer) class, before its actual rendering through the [`Viewer.view()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer/viewer/#view-com.groupdocs.viewer.options.ViewOptions-) method. GroupDocs.Viewer for such cases provides the [`ViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/viewinfo) class that can be obtained by calling a [`Viewer.getViewInfo()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer/viewer/#getViewInfo-com.groupdocs.viewer.options.ViewInfoOptions-) method. However, this [`ViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/viewinfo) class is common for all supported document formats and has no specific properties, which are present only in the mail messages.
+
+Starting from the [version 26.5](https://releases.groupdocs.com/viewer/java/release-notes/2026/groupdocs-viewer-for-java-26-5-release-notes/), the GroupDocs.Viewer public API has a new interface [`MailMessageViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/mailmessageviewinfo). This interface extends the common [`ViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/viewinfo) interface, so it has all its members, but also introduces a few new ones, specific for the mail messages:
+
+- [`getSent()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/mailmessageviewinfo/#getSent--) of `Date` type — returns a date and time, stored in the mail message in its original form “as-is”, without adjusting it to the local date time and so on.
+- [`getSubject()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/mailmessageviewinfo/#getSubject--) of `String` type — returns a subject of the mail message.
+- [`getFrom()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/mailmessageviewinfo/#getFrom--) of `String` type — returns a “From” email address.
+
+To obtain metadata of the given mail message, load it into the [`Viewer`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer/viewer) class through its constructor, and then call the [`Viewer.getViewInfo()`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer/viewer/#getViewInfo-com.groupdocs.viewer.options.ViewInfoOptions-) method. This method returns an instance of the [`ViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/viewinfo) interface, which should be cast to the [`MailMessageViewInfo`](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.results/mailmessageviewinfo) type. Source code is below:
+
+{{< tabs "get-email-info">}}
+{{< tab "Java" >}}
+```java
+import com.groupdocs.viewer.Viewer;
+import com.groupdocs.viewer.options.HtmlViewOptions;
+import com.groupdocs.viewer.options.ViewInfoOptions;
+import com.groupdocs.viewer.results.MailMessageViewInfo;
+import com.groupdocs.viewer.results.ViewInfo;
+// ...
+
+try (Viewer viewer = new Viewer("sample.eml")) {
+    ViewInfo generalInfo = viewer.getViewInfo(ViewInfoOptions.forHtmlView());
+    // explicit casting
+    MailMessageViewInfo mailMessageInfo = (MailMessageViewInfo) generalInfo;
+    System.out.printf("From: %s; Subject: %s; Sent: %s.%n",
+            mailMessageInfo.getFrom(), mailMessageInfo.getSubject(), mailMessageInfo.getSent());
+
+    // Render to any output format if needed
+    viewer.view(HtmlViewOptions.forEmbeddedResources());
+}
+```
+{{< /tab >}}
+{{< tab "sample.eml" >}}
+{{< tab-text >}}
+`sample.eml` is the sample file used in this example. Click [here](/viewer/java/_sample_files/rendering-basics/render-email-messages/sample.eml) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "p_1.html" >}}  
+```text
+HTML file (251 KB)
+```
+[Download full output](/viewer/java/_output_files/rendering-basics/render-email-messages/GetEmailInfo/p_1.html)
+{{< /tab >}}
+{{< /tabs >}}
+
 ## Email messages rendering demo
 
 The [View EML files online](https://products.groupdocs.app/viewer/eml) app is available to test and preview rendering output for email messages and other document formats.

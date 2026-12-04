@@ -235,3 +235,42 @@ try (Viewer viewer = new Viewer("invoice.xlsx")) {
 The following image demonstrates the result:
 
 ![Render cell comments](/viewer/java/images/rendering-basics/render-spreadsheets/render-excel-comments-to-png.png)
+
+## Set worksheet margins in the output pdf pages
+
+Use the [SpreadsheetOptions.setLeftMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/spreadsheetoptions/#setLeftMargin-double-), [setRightMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/spreadsheetoptions/#setRightMargin-double-), [setTopMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/spreadsheetoptions/#setTopMargin-double-) and [setBottomMargin](https://reference.groupdocs.com/viewer/java/com.groupdocs.viewer.options/spreadsheetoptions/#setBottomMargin-double-) methods to set margins for worksheets in the output pdf. If margins are set to a value less than 0 or not set then the default value will be used.
+
+The following code example demonstrates how to convert an Excel workbook to PDF and set optional margins for worksheets in the output PDF file:
+
+{{< tabs "set-worksheet-margins">}}
+{{< tab "Java" >}}
+```java
+import com.groupdocs.viewer.Viewer;
+import com.groupdocs.viewer.options.PdfViewOptions;
+// ...
+
+try (Viewer viewer = new Viewer("invoice.xlsx")) {
+    PdfViewOptions viewOptions = new PdfViewOptions("output.pdf");
+
+    // Set margins for worksheets in the output pdf pages
+    viewOptions.getSpreadsheetOptions().setLeftMargin(0);
+    viewOptions.getSpreadsheetOptions().setRightMargin(0.5);
+    viewOptions.getSpreadsheetOptions().setTopMargin(1);
+    viewOptions.getSpreadsheetOptions().setBottomMargin(-10); // set to default value
+
+    viewer.view(viewOptions);
+}
+```
+{{< /tab >}}
+{{< tab "invoice.xlsx" >}}
+{{< tab-text >}}
+`invoice.xlsx` is the sample file used in this example. Click [here](/viewer/java/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
+{{< /tab-text >}}
+{{< /tab >}}
+{{< tab "output.pdf" >}}  
+```text
+Binary file (PDF, 82 KB)
+```
+[Download full output](/viewer/java/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SetWorksheetMargins/output.pdf)
+{{< /tab >}}
+{{< /tabs >}}

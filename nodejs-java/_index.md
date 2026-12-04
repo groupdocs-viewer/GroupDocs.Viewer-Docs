@@ -15,10 +15,10 @@ AddLibInfoScript: True
 <img src="/logo/128x128/groupdocs-viewer-nodejs.png" alt="groupdocs-viewer-nodejs-java-home" align="left" style="width:110px; margin: 0 30px 30px 0"/>
 
 <dt class="flex flex-wrap align-center gdoc-props__meta">
-    <a href='https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-viewer/23.4/' class="release-version-link">
+    <a href='https://www.npmjs.com/package/@groupdocs/groupdocs.viewer/v/26.12' class="release-version-link">
         <span class="gdoc-props__tag tip">Latest version
-            <i class="release-version-number">23.4</i>
-            <i class="release-version-month">(April 2023)</i>
+            <i class="release-version-number">26.12</i>
+            <i class="release-version-month">(December 2026)</i>
         </span>
     </a>
 </dt>
