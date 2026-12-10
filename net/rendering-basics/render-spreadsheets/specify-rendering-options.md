@@ -79,7 +79,7 @@ End Module
 ```text
 Binary file (PDF, 87 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHeadings/render-headings.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHeadings/render-headings.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -134,7 +134,7 @@ End Module
 ```text
 Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderGridLines/render-grid-lines.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingGridLines/render-grid-lines.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -209,7 +209,7 @@ End Module
 ```text
 Binary file (PDF, 82 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SetTextOverflowMode/set-text-overflow-mode.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyTextOverflowMode/set-text-overflow-mode.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -268,7 +268,7 @@ End Module
 ```text
 Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenRowsAndColumns/render-hidden-rows-and-columns.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenRowsAndColumns/render-hidden-rows-and-columns.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -325,7 +325,7 @@ End Module
 ```text
 Binary file (PDF, 85 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenPages/render-hidden-pages.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenPages/render-hidden-pages.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -380,7 +380,7 @@ End Module
 ```text
 Binary file (PDF, 82 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SkipEmptyRowsAndColumns/skip-empty-rows-and-columns.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifySkippingEmptyRowsAndColumns/skip-empty-rows-and-columns.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -431,13 +431,13 @@ End Module
 `with_comments.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/with_comments.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "render-comments.zip" >}}  
+{{< tab "rendering-comments.zip" >}}  
 ```text
 output_1.png (25 KB)
 output_2.png (103 KB)
 output_3.png (30 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderComments/render-comments.zip)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingComments/rendering-comments.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -500,6 +500,6 @@ End Module
 ```text
 Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SetWorksheetMargins/set-worksheet-margins.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyWorksheetMargins/set-worksheet-margins.pdf)
 {{< /tab >}}
 {{< /tabs >}}

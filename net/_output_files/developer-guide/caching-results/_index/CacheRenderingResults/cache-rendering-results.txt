@@ -1,2 +1,2 @@
-Time taken on first call to View method 4270 (ms).
-Time taken on second call to View method 17 (ms).
+Time taken on first call to View method 1253 (ms).
+Time taken on second call to View method 18 (ms).

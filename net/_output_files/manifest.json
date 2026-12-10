@@ -17,7 +17,7 @@
     "type": "text",
     "file": "cache-rendering-results.txt",
     "path": "developer-guide/caching-results/_index/CacheRenderingResults/cache-rendering-results.txt",
-    "preview": "Time taken on first call to View method 4270 (ms).\nTime taken on second call to View method 17 (ms).",
+    "preview": "Time taken on first call to View method 1253 (ms).\nTime taken on second call to View method 18 (ms).",
     "function": "CacheRenderingResults"
   },
   "get-used-fonts": {
@@ -120,26 +120,41 @@
     "preview": "p_1.html (253 KB)\np_2.html (110 KB)\np_3.html (148 KB)\np_4.html (1001 KB)\np_5.html (86 KB)",
     "function": "SpecifyFileTypeWhenLoading"
   },
-  "write-logs-to-file": {
-    "type": "file",
-    "file": "write-logs-to-file.log",
-    "path": "developer-guide/logging/WriteLogsToFile/write-logs-to-file.log",
-    "preview": "[TRACE] Rendering into HTML with embedded resources.\n[TRACE] Detecting file type by extension.\n[TRACE] File type detected successfully: Microsoft Word Open XML Document.\n[TRACE] Opening document.\n[TRACE] Document is loaded.\n[TRACE] Applying options.\n[TRACE] Converting page 1.\n[TRACE] Page 1 conversion completed.\n[TRACE] Converting page 2.\n[TRACE] Page 2 conversion completed.\n[TRUNCATED]",
-    "function": "WriteLogsToFile"
+  "logging-write-to-file": {
+    "type": "zip",
+    "file": "logging-write-to-file.zip",
+    "path": "developer-guide/logging/LoggingWriteToFile/logging-write-to-file.zip",
+    "contents": [
+      "write-logs-to-file.html",
+      "write-logs-to-file.log"
+    ],
+    "preview": "write-logs-to-file.html (86 KB)\nwrite-logs-to-file.log (616 bytes)",
+    "function": "LoggingWriteToFile"
   },
-  "write-logs-to-console": {
-    "type": "text",
-    "file": "write-logs-to-console.txt",
-    "path": "developer-guide/logging/WriteLogsToConsole/write-logs-to-console.txt",
-    "preview": "[TRACE] Rendering into HTML with embedded resources.\n[TRACE] Detecting file type by extension.\n[TRACE] File type detected successfully: Microsoft Word Open XML Document.\n[TRACE] Opening document.\n[TRACE] Document is loaded.\n[TRACE] Applying options.\n[TRACE] Converting page 1.\n[TRACE] Page 1 conversion completed.\n[TRACE] Converting page 2.\n[TRACE] Page 2 conversion completed.\n[TRUNCATED]",
-    "function": "WriteLogsToConsole"
+  "logging-write-to-console": {
+    "type": "zip",
+    "file": "logging-write-to-console.zip",
+    "path": "developer-guide/logging/LoggingWriteToConsole/logging-write-to-console.zip",
+    "contents": [
+      "p_1.html",
+      "p_2.html",
+      "p_3.html",
+      "p_4.html",
+      "p_5.html"
+    ],
+    "preview": "p_1.html (253 KB)\np_2.html (110 KB)\np_3.html (148 KB)\np_4.html (1001 KB)\np_5.html (86 KB)",
+    "function": "LoggingWriteToConsole"
   },
-  "write-logs-with-custom-logger": {
-    "type": "file",
-    "file": "output.log",
-    "path": "developer-guide/logging/WriteLogsWithCustomLogger/output.log",
-    "preview": "[TRACE] Rendering into HTML with embedded resources.\n[TRACE] Detecting file type by extension.\n[TRACE] File type detected successfully: Microsoft Word Open XML Document.\n[TRACE] Opening document.\n[TRACE] Document is loaded.\n[TRACE] Applying options.\n[TRACE] Converting page 1.\n[TRACE] Page 1 conversion completed.\n[TRACE] Converting page 2.\n[TRACE] Page 2 conversion completed.\n[TRUNCATED]",
-    "function": "WriteLogsWithCustomLogger"
+  "logging-write-with-custom-logger": {
+    "type": "zip",
+    "file": "logging-write-with-custom-logger.zip",
+    "path": "developer-guide/logging/LoggingWriteWithCustomLogger/logging-write-with-custom-logger.zip",
+    "contents": [
+      "output.log",
+      "result.html"
+    ],
+    "preview": "output.log (616 bytes)\nresult.html (86 KB)",
+    "function": "LoggingWriteWithCustomLogger"
   },
   "convert-and-view-attachments": {
     "type": "file",
@@ -700,10 +715,10 @@
     "preview": "p_1.html (253 KB)\np_2.html (110 KB)\np_3.html (148 KB)\np_4.html (1001 KB)\np_5.html (86 KB)",
     "function": "MigrateNewApi"
   },
-  "quick-example-html": {
+  "overview-quick-example-html": {
     "type": "zip",
-    "file": "quick-example-html.zip",
-    "path": "product-overview/QuickExampleHtml/quick-example-html.zip",
+    "file": "overview-quick-example-html.zip",
+    "path": "product-overview/OverviewQuickExampleHtml/overview-quick-example-html.zip",
     "contents": [
       "page_1.html",
       "page_2.html",
@@ -712,14 +727,14 @@
       "page_5.html"
     ],
     "preview": "page_1.html (253 KB)\npage_2.html (110 KB)\npage_3.html (148 KB)\npage_4.html (1001 KB)\npage_5.html (86 KB)",
-    "function": "QuickExampleHtml"
+    "function": "OverviewQuickExampleHtml"
   },
-  "quick-example-protected-pdf": {
+  "overview-quick-example-protected-pdf": {
     "type": "file",
     "file": "protected.pdf",
-    "path": "product-overview/QuickExampleProtectedPdf/protected.pdf",
+    "path": "product-overview/OverviewQuickExampleProtectedPdf/protected.pdf",
     "preview": "Binary file (PDF, 77 KB)",
-    "function": "QuickExampleProtectedPdf"
+    "function": "OverviewQuickExampleProtectedPdf"
   },
   "render-archive-to-html": {
     "type": "zip",
@@ -850,31 +865,31 @@
     "preview": "Binary file (PDF, 3 KB)",
     "function": "RenderSpecificLayers"
   },
-  "set-background-color": {
+  "specify-background-color": {
     "type": "file",
     "file": "set-background-color.pdf",
-    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SetBackgroundColor/set-background-color.pdf",
+    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SpecifyBackgroundColor/set-background-color.pdf",
     "preview": "Binary file (PDF, 97 KB)",
-    "function": "SetBackgroundColor"
+    "function": "SpecifyBackgroundColor"
   },
-  "set-image-size": {
+  "specify-image-size": {
     "type": "file",
     "file": "output.png",
-    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SetImageSize/output.png",
+    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SpecifyImageSize/output.png",
     "preview": "Binary file (PNG, 19 KB)",
-    "function": "SetImageSize"
+    "function": "SpecifyImageSize"
   },
-  "apply-pc3-file": {
+  "options-for-pc3-file": {
     "type": "file",
     "file": "apply-pc3-file.pdf",
-    "path": "rendering-basics/render-cad-documents/specify-rendering-options/ApplyPc3File/apply-pc3-file.pdf",
+    "path": "rendering-basics/render-cad-documents/specify-rendering-options/OptionsForPc3File/apply-pc3-file.pdf",
     "preview": "Binary file (PDF, 97 KB)",
-    "function": "ApplyPc3File"
+    "function": "OptionsForPc3File"
   },
-  "split-drawing-into-tiles": {
+  "rendering-drawing-into-tiles": {
     "type": "zip",
-    "file": "split-drawing-into-tiles.zip",
-    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SplitDrawingIntoTiles/split-drawing-into-tiles.zip",
+    "file": "rendering-drawing-into-tiles.zip",
+    "path": "rendering-basics/render-cad-documents/specify-rendering-options/RenderingDrawingIntoTiles/rendering-drawing-into-tiles.zip",
     "contents": [
       "page_1.html",
       "page_2.html",
@@ -882,14 +897,14 @@
       "page_4.html"
     ],
     "preview": "page_1.html (104 KB)\npage_2.html (113 KB)\npage_3.html (61 KB)\npage_4.html (171 KB)",
-    "function": "SplitDrawingIntoTiles"
+    "function": "RenderingDrawingIntoTiles"
   },
-  "enable-performance-mode": {
+  "specify-performance-mode": {
     "type": "file",
     "file": "Output-Page#1.html",
-    "path": "rendering-basics/render-cad-documents/specify-rendering-options/EnablePerformanceMode/Output-Page#1.html",
+    "path": "rendering-basics/render-cad-documents/specify-rendering-options/SpecifyPerformanceMode/Output-Page#1.html",
     "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta charset=\"utf-8\" />\n    <title>Page-1</title>\n</head>\n<body>\n    <div id=\"main_image\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"body_-2031395107_233403\" width=\"1000\" height=\"597.94\"><g transform=\"matrix(0.201 0 0 -0.201 0.004 597.94)\"><g><path d=\"M16.372 414.081L4716.217 414.081L4716.217 2764.004L16.372 2764.004L16.372 414.081\"\n[TRUNCATED]",
-    "function": "EnablePerformanceMode"
+    "function": "SpecifyPerformanceMode"
   },
   "render-ebook-to-html": {
     "type": "zip",
@@ -1818,73 +1833,73 @@
     "preview": "﻿<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns:v=\"urn:schemas-microsoft-com:vml\"\nxmlns:o=\"urn:schemas-microsoft-com:office:office\"\nxmlns:x=\"urn:schemas-microsoft-com:office:excel\"\nxmlns=\"http://www.w3.org/TR/REC-html40\">\n\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n<meta name=\"ProgId\" content=\"Excel.Sheet\"/>\n<meta name=\"Generator\" content=\"Aspose.Cells 26.10\"/>\n[TRUNCATED]",
     "function": "RenderCsvWithSeparatorDetection"
   },
-  "get-worksheet-names": {
+  "get-excel-worksheet-names": {
     "type": "text",
-    "file": "get-worksheet-names.txt",
-    "path": "rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets/GetWorksheetNames/get-worksheet-names.txt",
+    "file": "get-excel-worksheet-names.txt",
+    "path": "rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets/GetExcelWorksheetNames/get-excel-worksheet-names.txt",
     "preview": "The document contains the following worksheets:\n - Worksheet 1: 'Summary'\n - Worksheet 2: 'Orders'\n - Worksheet 3: 'Customers'",
-    "function": "GetWorksheetNames"
+    "function": "GetExcelWorksheetNames"
   },
-  "render-headings": {
+  "rendering-headings": {
     "type": "file",
     "file": "render-headings.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderHeadings/render-headings.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHeadings/render-headings.pdf",
     "preview": "Binary file (PDF, 87 KB)",
-    "function": "RenderHeadings"
+    "function": "RenderingHeadings"
   },
-  "render-grid-lines": {
+  "rendering-grid-lines": {
     "type": "file",
     "file": "render-grid-lines.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderGridLines/render-grid-lines.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderingGridLines/render-grid-lines.pdf",
     "preview": "Binary file (PDF, 83 KB)",
-    "function": "RenderGridLines"
+    "function": "RenderingGridLines"
   },
-  "set-text-overflow-mode": {
+  "specify-text-overflow-mode": {
     "type": "file",
     "file": "set-text-overflow-mode.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SetTextOverflowMode/set-text-overflow-mode.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyTextOverflowMode/set-text-overflow-mode.pdf",
     "preview": "Binary file (PDF, 82 KB)",
-    "function": "SetTextOverflowMode"
+    "function": "SpecifyTextOverflowMode"
   },
-  "render-hidden-rows-and-columns": {
+  "rendering-hidden-rows-and-columns": {
     "type": "file",
     "file": "render-hidden-rows-and-columns.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenRowsAndColumns/render-hidden-rows-and-columns.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenRowsAndColumns/render-hidden-rows-and-columns.pdf",
     "preview": "Binary file (PDF, 83 KB)",
-    "function": "RenderHiddenRowsAndColumns"
+    "function": "RenderingHiddenRowsAndColumns"
   },
-  "render-hidden-pages": {
+  "rendering-hidden-pages": {
     "type": "file",
     "file": "render-hidden-pages.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenPages/render-hidden-pages.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenPages/render-hidden-pages.pdf",
     "preview": "Binary file (PDF, 85 KB)",
-    "function": "RenderHiddenPages"
+    "function": "RenderingHiddenPages"
   },
-  "skip-empty-rows-and-columns": {
+  "specify-skipping-empty-rows-and-columns": {
     "type": "file",
     "file": "skip-empty-rows-and-columns.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SkipEmptyRowsAndColumns/skip-empty-rows-and-columns.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SpecifySkippingEmptyRowsAndColumns/skip-empty-rows-and-columns.pdf",
     "preview": "Binary file (PDF, 82 KB)",
-    "function": "SkipEmptyRowsAndColumns"
+    "function": "SpecifySkippingEmptyRowsAndColumns"
   },
-  "render-comments": {
+  "rendering-comments": {
     "type": "zip",
-    "file": "render-comments.zip",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderComments/render-comments.zip",
+    "file": "rendering-comments.zip",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/RenderingComments/rendering-comments.zip",
     "contents": [
       "output_1.png",
       "output_2.png",
       "output_3.png"
     ],
     "preview": "output_1.png (25 KB)\noutput_2.png (103 KB)\noutput_3.png (30 KB)",
-    "function": "RenderComments"
+    "function": "RenderingComments"
   },
-  "set-worksheet-margins": {
+  "specify-worksheet-margins": {
     "type": "file",
     "file": "set-worksheet-margins.pdf",
-    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SetWorksheetMargins/set-worksheet-margins.pdf",
+    "path": "rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyWorksheetMargins/set-worksheet-margins.pdf",
     "preview": "Binary file (PDF, 83 KB)",
-    "function": "SetWorksheetMargins"
+    "function": "SpecifyWorksheetMargins"
   },
   "render-worksheet-on-one-page": {
     "type": "file",
@@ -1900,19 +1915,19 @@
     "preview": "Binary file (PDF, 75 KB)",
     "function": "SplitWorksheetByPageBreaks"
   },
-  "render-only-print-area": {
+  "worksheet-render-only-print-area": {
     "type": "file",
     "file": "render-only-print-area.pdf",
-    "path": "rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderOnlyPrintArea/render-only-print-area.pdf",
+    "path": "rendering-basics/render-spreadsheets/split-worksheet-into-pages/WorksheetRenderOnlyPrintArea/render-only-print-area.pdf",
     "preview": "Binary file (PDF, 54 KB)",
-    "function": "RenderOnlyPrintArea"
+    "function": "WorksheetRenderOnlyPrintArea"
   },
-  "render-print-area-by-page-breaks": {
+  "split-print-area-by-page-breaks": {
     "type": "file",
     "file": "Financial Sample.pdf",
-    "path": "rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderPrintAreaByPageBreaks/Financial Sample.pdf",
+    "path": "rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitPrintAreaByPageBreaks/Financial Sample.pdf",
     "preview": "Binary file (PDF, 59 KB)",
-    "function": "RenderPrintAreaByPageBreaks"
+    "function": "SplitPrintAreaByPageBreaks"
   },
   "split-worksheet-by-rows": {
     "type": "file",
@@ -3114,7 +3129,7 @@
       "render-word-unlink-toc_3.html",
       "render-word-unlink-toc_4.html"
     ],
-    "preview": "render-word-unlink-toc_1.html (68 KB)\nrender-word-unlink-toc_2.html (79 KB)\nrender-word-unlink-toc_3.html (76 KB)\nrender-word-unlink-toc_4.html (85 KB)",
+    "preview": "render-word-unlink-toc_1.html (69 KB)\nrender-word-unlink-toc_2.html (79 KB)\nrender-word-unlink-toc_3.html (76 KB)\nrender-word-unlink-toc_4.html (85 KB)",
     "function": "RenderWordUnlinkToc"
   },
   "render-word-without-updating-fields": {

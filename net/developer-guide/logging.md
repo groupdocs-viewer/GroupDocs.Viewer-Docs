@@ -76,21 +76,12 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "write-logs-to-file.log" >}}  
+{{< tab "logging-write-to-file.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+write-logs-to-file.html (86 KB)
+write-logs-to-file.log (616 bytes)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToFile/write-logs-to-file.log)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteToFile/logging-write-to-file.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -149,21 +140,15 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "write-logs-to-console.txt" >}}  
+{{< tab "logging-write-to-console.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+p_1.html (253 KB)
+p_2.html (110 KB)
+p_3.html (148 KB)
+p_4.html (1001 KB)
+p_5.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToConsole/write-logs-to-console.txt)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteToConsole/logging-write-to-console.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -380,20 +365,11 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.log" >}}  
+{{< tab "logging-write-with-custom-logger.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+output.log (616 bytes)
+result.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsWithCustomLogger/output.log)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteWithCustomLogger/logging-write-with-custom-logger.zip)
 {{< /tab >}}
 {{< /tabs >}}

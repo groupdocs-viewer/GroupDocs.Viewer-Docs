@@ -77,7 +77,7 @@ End Module
 ```text
 Binary file (PDF, 97 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SetBackgroundColor/set-background-color.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyBackgroundColor/set-background-color.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -137,7 +137,7 @@ End Module
 ```text
 Binary file (PNG, 19 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SetImageSize/output.png)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyImageSize/output.png)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -197,7 +197,7 @@ End Module
 ```text
 Binary file (PDF, 97 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/ApplyPc3File/apply-pc3-file.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/OptionsForPc3File/apply-pc3-file.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -303,14 +303,14 @@ End Module
 `sample.dwg` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-cad-documents/specify-rendering-options/sample.dwg) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "split-drawing-into-tiles.zip" >}}  
+{{< tab "rendering-drawing-into-tiles.zip" >}}  
 ```text
 page_1.html (104 KB)
 page_2.html (113 KB)
 page_3.html (61 KB)
 page_4.html (171 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SplitDrawingIntoTiles/split-drawing-into-tiles.zip)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/RenderingDrawingIntoTiles/rendering-drawing-into-tiles.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -373,7 +373,7 @@ End Module
 ```text
 HTML file (222 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/EnablePerformanceMode/Output-Page%231.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyPerformanceMode/Output-Page%231.html)
 {{< /tab >}}
 {{< /tabs >}}
 

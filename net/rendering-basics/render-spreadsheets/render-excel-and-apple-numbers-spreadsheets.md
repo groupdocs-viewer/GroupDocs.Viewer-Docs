@@ -790,14 +790,14 @@ End Module
 `sample.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets/sample.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "get-worksheet-names.txt" >}}  
+{{< tab "get-excel-worksheet-names.txt" >}}  
 ```text
 The document contains the following worksheets:
  - Worksheet 1: 'Summary'
  - Worksheet 2: 'Orders'
  - Worksheet 3: 'Customers'
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets/GetWorksheetNames/get-worksheet-names.txt)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/render-excel-and-apple-numbers-spreadsheets/GetExcelWorksheetNames/get-excel-worksheet-names.txt)
 {{< /tab >}}
 {{< /tabs >}}
 

@@ -209,7 +209,7 @@ End Using
 ```text
 Binary file (PDF, 54 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderOnlyPrintArea/render-only-print-area.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/WorksheetRenderOnlyPrintArea/render-only-print-area.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -274,7 +274,7 @@ End Using
 ```text
 Binary file (PDF, 59 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/RenderPrintAreaByPageBreaks/Financial%20Sample.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/split-worksheet-into-pages/SplitPrintAreaByPageBreaks/Financial%20Sample.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
