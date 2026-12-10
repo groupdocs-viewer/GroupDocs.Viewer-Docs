@@ -32,6 +32,8 @@ The `setup\windows.ps1` bootstrapper installs only what your delivery channel ne
 **Recommended — the installer** (wizard, or fully from the command line):
 
 ```powershell
+# NuGet channel: the bootstrapper installs the .NET 10 SDK
+powershell -ExecutionPolicy Bypass -File setup\windows.ps1 -Channel nuget
 ./install-groupdocs-mcp.ps1 -Channel nuget -Products viewer `
   -Clients claude-desktop,vscode -Verify
 ```

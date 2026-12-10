@@ -7,7 +7,7 @@ description: "The get_view_info MCP tool returns a document's file type, page co
 keywords: get_view_info MCP, document page count MCP, page dimensions AI agent, inspect document before rendering
 productName: GroupDocs.Viewer MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

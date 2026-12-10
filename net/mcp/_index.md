@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Viewer MCP server on the 
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Viewer.Mcp`](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp) (current **26.9.0**) |
+| Package | [`GroupDocs.Viewer.Mcp`](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Viewer.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-viewer/viewer-net-mcp` · `groupdocs/viewer-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

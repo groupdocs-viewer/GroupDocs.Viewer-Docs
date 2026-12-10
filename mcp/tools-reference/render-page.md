@@ -7,7 +7,7 @@ description: "The render_page MCP tool renders one page of a PDF, Word, Excel, P
 keywords: render_page MCP tool, render document page to PNG AI, preview PDF page agent, document page image MCP
 productName: GroupDocs.Viewer MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

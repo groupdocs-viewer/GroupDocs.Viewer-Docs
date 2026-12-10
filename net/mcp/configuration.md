@@ -29,7 +29,7 @@ Configure the GroupDocs.Viewer MCP server through **one config file**: the docum
 * `outputPath` — optional separate folder for rendered page images; empty = same as storage.
 * `licensePath` — empty string = evaluation mode (safe, no error); see [Licensing]({{< ref "viewer/mcp/getting-started/licensing.md" >}}).
 * Metered (pay-per-use) licensing is configured with environment variables rather than this file, so the private key is never written to disk — see [Licensing]({{< ref "viewer/mcp/getting-started/licensing.md" >}}#metered-pay-per-use-licensing).
-* `version` — `"latest"` or a pin such as `"26.9.0"`. Pinning is recommended for shared/committed configs.
+* `version` — `"latest"` or a pin such as `"26.12.1"`. Pinning is recommended for shared/committed configs.
 * Any CLI switch overrides the file: `-Channel`, `-Products`, `-Clients`, `-Version`.
 
 ## Environment variables (manual installs)

@@ -1,6 +1,6 @@
 {
-  "serverVersion": "26.9.0",
-  "capturedFrom": "GroupDocs.Viewer.Mcp@26.9.0",
+  "serverVersion": "26.12.1",
+  "capturedFrom": "GroupDocs.Viewer.Mcp@26.12.1",
   "tools": [
     {
       "name": "render_page",
