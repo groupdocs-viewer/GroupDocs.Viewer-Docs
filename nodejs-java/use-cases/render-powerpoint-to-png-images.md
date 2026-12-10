@@ -9,7 +9,8 @@ productName: GroupDocs.Viewer for Node.js via Java
 structuredData:
     showOrganization: True
 toc: true
-draft: true
+draft: false
+linkTitle: Render PowerPoint to PNG images
 ---
 
 ## Overview

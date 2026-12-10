@@ -10,4 +10,6 @@ hideChildren: False
 toc: False
 ---
 
-Practical GroupDocs.Viewer for Java scenarios that walk through a complete rendering flow with working sample code. Each page focuses on one problem — which view options to use, how to size the output, and how to save page images for the next step in your pipeline.
+Practical GroupDocs.Viewer for Java scenarios that walk through a complete rendering flow with working sample code. Each page focuses on one problem — which view options to use, how to size the output, and how to save page images for the next step in your pipeline:
+
+* [Render Excel workbooks to page PNGs]({{< ref "viewer/java/use-cases/render-excel-page-pngs-rag.md" >}}) — `Viewer` + `PngViewOptions` with fixed width/height for XLSX page images.

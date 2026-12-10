@@ -9,7 +9,8 @@ productName: GroupDocs.Viewer for Java
 structuredData:
     showOrganization: True
 toc: true
-draft: true
+draft: false
+linkTitle: Render Excel workbooks to page PNGs
 ---
 
 ## Overview
