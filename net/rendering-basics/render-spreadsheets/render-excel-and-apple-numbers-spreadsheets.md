@@ -734,7 +734,7 @@ GroupDocs.Viewer allows you to obtain information about the source spreadsheet f
 2. Call the [Viewer.GetViewInfo](https://reference.groupdocs.com/net/viewer/groupdocs.viewer/viewer/methods/getviewinfo) method and pass the `ViewInfoOptions` instance to this method as a parameter.
 3. Use the [Pages](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.results/viewinfo/properties/pages) property of the returned [ViewInfo](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.results/viewinfo) object to iterate through the list of worksheets and retrieve the worksheet names.
 
-{{< tabs "get-worksheet-names">}}
+{{< tabs "get-excel-worksheet-names">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;

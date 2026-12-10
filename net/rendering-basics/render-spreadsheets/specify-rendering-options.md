@@ -34,7 +34,7 @@ Enable the [SpreadsheetOptions.RenderHeadings](https://reference.groupdocs.com/v
 
 The following example demonstrates how to convert an Excel workbook to PDF and display row and column headings in the output PDF file:
 
-{{< tabs "render-headings">}}
+{{< tabs "rendering-headings">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -89,7 +89,7 @@ Use the [SpreadsheetOptions.RenderGridLines](https://reference.groupdocs.com/net
 
 The following code example demonstrates how to convert an Excel workbook to PDF and display gridlines in the output PDF file:
 
-{{< tabs "render-grid-lines">}}
+{{< tabs "rendering-grid-lines">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -164,7 +164,7 @@ You can set the [TextOverflowMode](https://reference.groupdocs.com/viewer/net/gr
 
 The following example demonstrates how to set this option in code:
 
-{{< tabs "set-text-overflow-mode">}}
+{{< tabs "specify-text-overflow-mode">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -221,7 +221,7 @@ The example below demonstrates how to set this option in code. The rows **20** a
 
 ![Hidden rows and columns in a worksheet](/viewer/net/images/rendering-basics/render-spreadsheets/excel-hidden-columns-and-rows.png)
 
-{{< tabs "render-hidden-rows-and-columns">}}
+{{< tabs "rendering-hidden-rows-and-columns">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -280,7 +280,7 @@ If your spreadsheet file contains hidden worksheets, enable the [ViewOptions.Ren
 
 The following example demonstrates how to set this option in code:
 
-{{< tabs "render-hidden-pages">}}
+{{< tabs "rendering-hidden-pages">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -333,7 +333,7 @@ Binary file (PDF, 85 KB)
 
 GroupDocs.Viewer supports the [SpreadsheetOptions.SkipEmptyRows](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/properties/skipemptyrows) and [SpreadsheetOptions.SkipEmptyColumns](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/properties/skipemptycolumns) properties that allow you to skip blank rows and columns when you convert your spreadsheet file to HTML, PDF, or image format.
 
-{{< tabs "skip-empty-rows-and-columns">}}
+{{< tabs "specify-skipping-empty-rows-and-columns">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -388,7 +388,7 @@ Binary file (PDF, 82 KB)
 
 Cell comments are rendered by default: the [ViewOptions.RenderComments](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/baseviewoptions/properties/rendercomments) property is `true` unless you change it. The example below sets it explicitly; set it to `false` to hide the comments when you render your spreadsheet in HTML, PDF, PNG, or JPEG format.
 
-{{< tabs "render-comments">}}
+{{< tabs "rendering-comments">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -447,7 +447,7 @@ Use the [SpreadsheetOptions.LeftMargin, RightMargin, TopMargin and BottomMargin]
 
 The following code example demonstrates how to convert an Excel workbook to PDF and set optional margins for worksheets in the output PDF file:
 
-{{< tabs "set-worksheet-margins">}}
+{{< tabs "specify-worksheet-margins">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;

@@ -160,7 +160,7 @@ Along with the page breaks, the Microsoft Excel has a “Print Area” concept. 
 
 GroupDocs.Viewer also supports this option — in that case each cell range within the print area will be placed on a separate page. For achieving this call the [`SpreadsheetOptions.ForRenderingPrintArea`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/methods/forrenderingprintarea) static method and assign the returned [`SpreadsheetOptions`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/) instance to the [`ViewOptions.SpreadsheetOptions`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/baseviewoptions/properties/spreadsheetoptions) property. The following example shows how to do this.
 
-{{< tabs "render-only-print-area">}}
+{{< tabs "worksheet-render-only-print-area">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -225,7 +225,7 @@ In the following screenshot the red line shows the print area, and the blue line
 
 The following example renders the Microsoft Excel spreadsheet using page breaks and print areas displayed in the screenshot above to PDF:
 
-{{< tabs "render-print-area-by-page-breaks">}}
+{{< tabs "split-print-area-by-page-breaks">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;

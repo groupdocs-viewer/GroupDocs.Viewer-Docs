@@ -46,7 +46,7 @@ Common use cases:
 
 ## Quick Example
 
-{{< tabs "quick-example-html">}}
+{{< tabs "overview-quick-example-html">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -79,7 +79,7 @@ page_5.html (86 KB)
 
 The next example opens a password-protected document and renders it to PDF with a watermark:
 
-{{< tabs "quick-example-protected-pdf">}}
+{{< tabs "overview-quick-example-protected-pdf">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;

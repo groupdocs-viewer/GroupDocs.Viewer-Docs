@@ -25,7 +25,7 @@ The log contains the following three types of messages:
 
 The following code snippet shows how to log to a file using the [FileLogger](https://reference.groupdocs.com/net/viewer/groupdocs.viewer.logging/filelogger) class:
 
-{{< tabs "write-logs-to-file">}}
+{{< tabs "logging-write-to-file">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -98,7 +98,7 @@ End Module
 
 The following code snippet shows how to log to the console using the [ConsoleLogger](https://reference.groupdocs.com/net/viewer/groupdocs.viewer.logging/consolelogger) class:
 
-{{< tabs "write-logs-to-console">}}
+{{< tabs "logging-write-to-console">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -177,7 +177,7 @@ To create a logger, implement the [ILogger](https://reference.groupdocs.com/net/
 
 The following code snippet shows how to implement a simple file logger:
 
-{{< tabs "write-logs-with-custom-logger">}}
+{{< tabs "logging-write-with-custom-logger">}}
 {{< tab "C#" >}}
 ```csharp
 using System;
