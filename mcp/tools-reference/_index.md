@@ -7,11 +7,11 @@ description: "Complete reference of every tool the GroupDocs.Viewer MCP server e
 keywords: MCP tools list document viewer, render_page MCP tool, get_view_info MCP, document page to image MCP
 productName: GroupDocs.Viewer MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 
-Complete reference of every tool the GroupDocs.Viewer MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.9.0** (raw capture: `tools-list.generated.json` in this section's source).
+Complete reference of every tool the GroupDocs.Viewer MCP server exposes to AI agents, with parameters, example prompts, and results. Captured from a live `tools/list` call against server version **26.12.1** (raw capture: `tools-list.generated.json` in this section's source).
 
 | Tool | What it does |
 |---|---|

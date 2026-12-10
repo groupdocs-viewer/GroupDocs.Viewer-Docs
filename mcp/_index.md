@@ -95,5 +95,6 @@ The server uses MCP's **local stdio transport**: your AI client starts the serve
 
 * [Quick start]({{< ref "viewer/mcp/getting-started/_index.md" >}}) · [Use cases]({{< ref "viewer/mcp/use-cases/_index.md" >}}) · [Troubleshooting & FAQ]({{< ref "viewer/mcp/troubleshooting-faq.md" >}})
 * GitHub: [server source](https://github.com/groupdocs-viewer/GroupDocs.Viewer.Mcp) · [installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer) · [integration tests](https://github.com/groupdocs-viewer/GroupDocs.Viewer.Mcp.Tests)
-* [NuGet package](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp) · [Docker image](https://github.com/orgs/groupdocs-viewer/packages/container/package/viewer-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-viewer/groupdocs-viewer-mcp)
+* [Product page](https://products.groupdocs.com/viewer/mcp/) · [NuGet package](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp) · [Docker image](https://github.com/orgs/groupdocs-viewer/packages/container/package/viewer-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-viewer/groupdocs-viewer-mcp)
+* [Other GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/) — every server with its version, install command and links
 * Questions: [Viewer forum](https://forum.groupdocs.com/c/viewer/9)

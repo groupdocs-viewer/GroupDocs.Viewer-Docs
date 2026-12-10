@@ -7,7 +7,7 @@ description: "The get_license_status MCP tool reports which licensing mode the s
 keywords: get_license_status MCP, check MCP server license, metered consumption MCP, MCP evaluation mode check
 productName: GroupDocs.Viewer MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 
@@ -40,8 +40,8 @@ Evaluation mode — nothing configured:
 {
   "mode": "evaluation",
   "licensed": false,
-  "server": { "name": "GroupDocs.Viewer.Mcp", "version": "26.9.0" },
-  "engine": { "name": "GroupDocs.Viewer", "version": "26.4" },
+  "server": { "name": "GroupDocs.Viewer.Mcp", "version": "26.12.1" },
+  "engine": { "name": "GroupDocs.Viewer", "version": "26.10" },
   "note": "No license configured — output may carry evaluation limitations. ..."
 }
 ```
@@ -56,8 +56,8 @@ Metered mode — both keys accepted:
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Viewer.Mcp", "version": "26.9.0" },
-  "engine": { "name": "GroupDocs.Viewer", "version": "26.4" }
+  "server": { "name": "GroupDocs.Viewer.Mcp", "version": "26.12.1" },
+  "engine": { "name": "GroupDocs.Viewer", "version": "26.10" }
 }
 ```
 
