@@ -46,7 +46,7 @@ Common use cases:
 
 ## Quick Example
 
-{{< tabs "quick-example-html">}}
+{{< tabs "overview-quick-example-html">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -65,21 +65,21 @@ using (Viewer viewer = new Viewer("./sample.docx"))
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/product-overview/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "quick-example-html.zip" >}}  
+{{< tab "overview-quick-example-html.zip" >}}  
 ```text
-page_1.html (228 KB)
+page_1.html (253 KB)
 page_2.html (110 KB)
-page_3.html (142 KB)
-page_4.html (885 KB)
+page_3.html (148 KB)
+page_4.html (1001 KB)
 page_5.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/product-overview/QuickExampleHtml/quick-example-html.zip)
+[Download full output](/viewer/net/_output_files/product-overview/OverviewQuickExampleHtml/overview-quick-example-html.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
 The next example opens a password-protected document and renders it to PDF with a watermark:
 
-{{< tabs "quick-example-protected-pdf">}}
+{{< tabs "overview-quick-example-protected-pdf">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -106,7 +106,7 @@ using (Viewer viewer = new Viewer("./protected.docx", loadOptions))
 ```text
 Binary file (PDF, 77 KB)
 ```
-[Download full output](/viewer/net/_output_files/product-overview/QuickExampleProtectedPdf/protected.pdf)
+[Download full output](/viewer/net/_output_files/product-overview/OverviewQuickExampleProtectedPdf/protected.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 

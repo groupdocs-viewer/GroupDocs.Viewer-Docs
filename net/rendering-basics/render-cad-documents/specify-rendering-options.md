@@ -28,7 +28,7 @@ Use the [CadOptions.BackgroundColor](https://reference.groupdocs.com/viewer/net/
 
 The following code snippet converts a CAD drawing to PDF and sets the background color of PDF pages to light yellow:
 
-{{< tabs "set-background-color">}}
+{{< tabs "specify-background-color">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -39,7 +39,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("sample.dwg"))
 {
     // Convert the document to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("set-background-color.pdf");
 
     // Specify the background color.
     viewOptions.CadOptions.BackgroundColor = Argb32Color.Transparent;
@@ -58,7 +58,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("sample.dwg")
             ' Convert the document to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("set-background-color.pdf")
         
             ' Specify the background color.
             viewOptions.CadOptions.BackgroundColor = Argb32Color.Transparent
@@ -73,11 +73,11 @@ End Module
 `sample.dwg` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-cad-documents/specify-rendering-options/sample.dwg) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "set-background-color.pdf" >}}  
 ```text
 Binary file (PDF, 97 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SetBackgroundColor/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyBackgroundColor/set-background-color.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -92,7 +92,7 @@ Binary file (PDF, 97 KB)
 
 The following example converts a CAD drawing to PNG format and reduces the width and height of the output image by 50%:
 
-{{< tabs "set-image-size">}}
+{{< tabs "specify-image-size">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -137,7 +137,7 @@ End Module
 ```text
 Binary file (PNG, 19 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SetImageSize/output.png)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyImageSize/output.png)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -147,7 +147,7 @@ When you render all layouts/sheets contained in a CAD file (the [CadOptions.Rend
 
 AutoCAD allows you to configure plotter settings and save them as a PC3 file (Plotter Configuration Version 3) for later use. With GroupDocs.Viewer, you can apply width and height values from a PC3 file to the output file when you convert your CAD drawing to HTML, PDF, or image format. Use the [CadOptions.Pc3File](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/cadoptions/properties/pc3file) property for a target view to specify a path to the PC3 file with required settings. The default location for PC3 files is "*C:\Users\\[Username]\\AppData\Roaming\Autodesk\AutoCAD [Version]\\[Version Code]\\[Language]\Plotters*".
 
-{{< tabs "apply-pc3-file">}}
+{{< tabs "options-for-pc3-file">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -157,7 +157,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("sample.dwg"))
 {
     // Convert the diagram to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("apply-pc3-file.pdf");
     // Specify a path to the PC3 file.
     viewOptions.CadOptions.Pc3File = "small_page.pc3";
     viewer.View(viewOptions);
@@ -174,7 +174,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("sample.dwg")
             ' Convert the diagram to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("apply-pc3-file.pdf")
             ' Specify a path to the PC3 file.
             viewOptions.CadOptions.Pc3File = "small_page.pc3"
             viewer.View(viewOptions)
@@ -193,11 +193,11 @@ End Module
 `small_page.pc3` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-cad-documents/specify-rendering-options/small_page.pc3) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "apply-pc3-file.pdf" >}}  
 ```text
 Binary file (PDF, 97 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/ApplyPc3File/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/OptionsForPc3File/apply-pc3-file.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -215,7 +215,7 @@ After you create all tiles, add them to the [ViewOptions.CadOptions.Tiles](https
 
 The following example demonstrates how to split a CAD drawing into four tiles (2x2) of equal size:
 
-{{< tabs "split-drawing-into-tiles">}}
+{{< tabs "rendering-drawing-into-tiles">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -303,14 +303,14 @@ End Module
 `sample.dwg` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-cad-documents/specify-rendering-options/sample.dwg) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "split-drawing-into-tiles.zip" >}}  
+{{< tab "rendering-drawing-into-tiles.zip" >}}  
 ```text
 page_1.html (104 KB)
 page_2.html (113 KB)
 page_3.html (61 KB)
 page_4.html (171 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SplitDrawingIntoTiles/split-drawing-into-tiles.zip)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/RenderingDrawingIntoTiles/rendering-drawing-into-tiles.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -326,7 +326,7 @@ Starting from the version 24.2 the GroupDocs.Viewer introduces a new public prop
 
 Enabling this mode is pretty simple — just create an instance of the [`CadOptions`](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/cadoptions) class by using [any of the static methods described above](#ctors), and then set the value for the `EnablePerformanceConversionMode` property. Example is below:
 
-{{< tabs "enable-performance-mode">}}
+{{< tabs "specify-performance-mode">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -373,7 +373,7 @@ End Module
 ```text
 HTML file (222 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/EnablePerformanceMode/Output-Page%231.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-cad-documents/specify-rendering-options/SpecifyPerformanceMode/Output-Page%231.html)
 {{< /tab >}}
 {{< /tabs >}}
 

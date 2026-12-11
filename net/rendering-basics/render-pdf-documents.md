@@ -49,7 +49,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create an HTML file for each PDF page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-to-html_{0}.html");
     viewer.View(viewOptions);
 }
 ```
@@ -65,7 +65,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create an HTML file for each PDF page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-to-html_{0}.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -79,10 +79,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-to-html.zip" >}}  
 ```text
-page_1.html (732 KB)
-page_2.html (402 KB)
-page_3.html (408 KB)
-page_4.html (85 KB)
+render-pdf-to-html_1.html (732 KB)
+render-pdf-to-html_2.html (402 KB)
+render-pdf-to-html_3.html (408 KB)
+render-pdf-to-html_4.html (85 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfToHtml/render-pdf-to-html.zip)
 {{< /tab >}}
@@ -108,7 +108,7 @@ using (var viewer = new Viewer("sample.pdf"))
     // Create an HTML file for each PDF page.
     // Specify the HTML file names and location of external resources.
     // {0} and {1} are replaced with the current page number and resource name, respectively.
-    var viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
+    var viewOptions = HtmlViewOptions.ForExternalResources("render-pdf-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
     viewer.View(viewOptions);
 }
 ```
@@ -125,7 +125,7 @@ Module Program
             ' Create an HTML file for each PDF page.
             ' Specify the HTML file names and location of external resources.
             ' {0} and {1} are replaced with the current page number and resource name, respectively.
-            Dim viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}")
+            Dim viewOptions = HtmlViewOptions.ForExternalResources("render-pdf-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -139,16 +139,16 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-to-html-external.zip" >}}  
 ```text
-page_1.html (3 KB)
 page_1/resource_1_f.woff (10 KB)
 page_1/resource_1_f1.woff (22 KB)
 page_1/resource_1_i.png (513 KB)
 page_1/resource_1_s.css (2 KB)
-page_2.html (9 KB)
 page_2/resource_2_f.woff (13 KB)
 page_2/resource_2_f1.woff (23 KB)
 page_2/resource_2_i.png (256 KB)
 page_2/resource_2_s.css (3 KB)
+page_3/resource_3_f.woff (17 KB)
+page_3/resource_3_f1.woff (23 KB)
 [TRUNCATED] (21 files total)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfToHtmlExternal/render-pdf-to-html-external.zip)
@@ -180,7 +180,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create an HTML file for each PDF page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-fluid-layout_{0}.html");
     // Disable fixed layout.
     viewOptions.PdfOptions.FixedLayout = false;
     viewer.View(viewOptions);
@@ -198,7 +198,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create an HTML file for each PDF page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-fluid-layout_{0}.html")
             ' Disable fixed layout.
             viewOptions.PdfOptions.FixedLayout = False
             viewer.View(viewOptions)
@@ -214,10 +214,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-fluid-layout.zip" >}}  
 ```text
-page_1.html (45 KB)
-page_2.html (52 KB)
-page_3.html (57 KB)
-page_4.html (63 KB)
+render-pdf-fluid-layout_1.html (45 KB)
+render-pdf-fluid-layout_2.html (52 KB)
+render-pdf-fluid-layout_3.html (57 KB)
+render-pdf-fluid-layout_4.html (63 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfFluidLayout/render-pdf-fluid-layout.zip)
 {{< /tab >}}
@@ -254,7 +254,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-with-image-quality_{0}.html");
     // Set image quality to medium.
     viewOptions.PdfOptions.ImageQuality = ImageQuality.Medium;
     viewer.View(viewOptions);
@@ -272,7 +272,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-with-image-quality_{0}.html")
             ' Set image quality to medium.
             viewOptions.PdfOptions.ImageQuality = ImageQuality.Medium
             viewer.View(viewOptions)
@@ -288,10 +288,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-with-image-quality.zip" >}}  
 ```text
-page_1.html (2784 KB)
-page_2.html (1428 KB)
-page_3.html (1433 KB)
-page_4.html (138 KB)
+render-pdf-with-image-quality_1.html (2784 KB)
+render-pdf-with-image-quality_2.html (1428 KB)
+render-pdf-with-image-quality_3.html (1433 KB)
+render-pdf-with-image-quality_4.html (139 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfWithImageQuality/render-pdf-with-image-quality.zip)
 {{< /tab >}}
@@ -376,7 +376,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-with-layered-rendering_{0}.html");
     // Enable the multi-layer rendering.
     viewOptions.PdfOptions.EnableLayeredRendering = true;
     viewer.View(viewOptions);
@@ -394,7 +394,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-with-layered-rendering_{0}.html")
             ' Enable the multi-layer rendering.
             viewOptions.PdfOptions.EnableLayeredRendering = True
             viewer.View(viewOptions)
@@ -410,10 +410,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-with-layered-rendering.zip" >}}  
 ```text
-page_1.html (769 KB)
-page_2.html (493 KB)
-page_3.html (496 KB)
-page_4.html (114 KB)
+render-pdf-with-layered-rendering_1.html (769 KB)
+render-pdf-with-layered-rendering_2.html (494 KB)
+render-pdf-with-layered-rendering_3.html (496 KB)
+render-pdf-with-layered-rendering_4.html (114 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfWithLayeredRendering/render-pdf-with-layered-rendering.zip)
 {{< /tab >}}
@@ -436,7 +436,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create a PNG image for each PDF page.
     // {0} is replaced with the current page number in the image name.
-    var viewOptions = new PngViewOptions("output_{0}.png");
+    var viewOptions = new PngViewOptions("render-pdf-to-png_{0}.png");
     // Set width and height.
     viewOptions.Width = 800;
     viewOptions.Height = 900;
@@ -455,7 +455,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create a PNG image for each PDF page.
             ' {0} is replaced with the current page number in the image name.
-            Dim viewOptions = New PngViewOptions("output_{0}.png")
+            Dim viewOptions = New PngViewOptions("render-pdf-to-png_{0}.png")
             ' Set width and height.
             viewOptions.Width = 800
             viewOptions.Height = 900
@@ -472,10 +472,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-to-png.zip" >}}  
 ```text
-output_1.png (450 KB)
-output_2.png (237 KB)
-output_3.png (253 KB)
-output_4.png (73 KB)
+render-pdf-to-png_1.png (450 KB)
+render-pdf-to-png_2.png (237 KB)
+render-pdf-to-png_3.png (253 KB)
+render-pdf-to-png_4.png (73 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfToPng/render-pdf-to-png.zip)
 {{< /tab >}}
@@ -556,7 +556,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create a PNG image for each PDF page.
     // {0} is replaced with the current page number in the image name.
-    var viewOptions = new PngViewOptions("output_{0}.png");
+    var viewOptions = new PngViewOptions("render-pdf-preserve-page-size_{0}.png");
     // Preserve the size of document pages.
     viewOptions.PdfOptions.RenderOriginalPageSize = true;
     viewer.View(viewOptions);
@@ -574,7 +574,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create a PNG image for each PDF page.
             ' {0} is replaced with the current page number in the image name.
-            Dim viewOptions = New PngViewOptions("output_{0}.png")
+            Dim viewOptions = New PngViewOptions("render-pdf-preserve-page-size_{0}.png")
             ' Preserve the size of document pages.
             viewOptions.PdfOptions.RenderOriginalPageSize = True
             viewer.View(viewOptions)
@@ -590,10 +590,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-preserve-page-size.zip" >}}  
 ```text
-output_1.png (278 KB)
-output_2.png (110 KB)
-output_3.png (132 KB)
-output_4.png (24 KB)
+render-pdf-preserve-page-size_1.png (283 KB)
+render-pdf-preserve-page-size_2.png (112 KB)
+render-pdf-preserve-page-size_3.png (133 KB)
+render-pdf-preserve-page-size_4.png (24 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfPreservePageSize/render-pdf-preserve-page-size.zip)
 {{< /tab >}}
@@ -614,7 +614,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create a PNG image for each PDF page.
     // {0} is replaced with the current page number in the image name.
-    var viewOptions = new PngViewOptions("output_{0}.png");
+    var viewOptions = new PngViewOptions("render-pdf-with-font-hinting_{0}.png");
     //Enable font hinting
     viewOptions.PdfOptions.EnableFontHinting = true;
     viewer.View(viewOptions);
@@ -632,7 +632,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create a PNG image for each PDF page.
             ' {0} is replaced with the current page number in the image name.
-            Dim viewOptions = New PngViewOptions("output_{0}.png")
+            Dim viewOptions = New PngViewOptions("render-pdf-with-font-hinting_{0}.png")
             'Enable font hinting
             viewOptions.PdfOptions.EnableFontHinting = True
             viewer.View(viewOptions)
@@ -648,10 +648,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-with-font-hinting.zip" >}}  
 ```text
-output_1.png (961 KB)
-output_2.png (401 KB)
-output_3.png (425 KB)
-output_4.png (63 KB)
+render-pdf-with-font-hinting_1.png (976 KB)
+render-pdf-with-font-hinting_2.png (406 KB)
+render-pdf-with-font-hinting_3.png (427 KB)
+render-pdf-with-font-hinting_4.png (64 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfWithFontHinting/render-pdf-with-font-hinting.zip)
 {{< /tab >}}
@@ -674,7 +674,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-disable-char-grouping_{0}.html");
     // Disable character grouping
     viewOptions.PdfOptions.DisableCharsGrouping = true;
     viewer.View(viewOptions);
@@ -692,7 +692,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-disable-char-grouping_{0}.html")
             ' Disable character grouping
             viewOptions.PdfOptions.DisableCharsGrouping = True
             viewer.View(viewOptions)
@@ -708,10 +708,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-disable-char-grouping.zip" >}}  
 ```text
-page_1.html (786 KB)
-page_2.html (513 KB)
-page_3.html (543 KB)
-page_4.html (153 KB)
+render-pdf-disable-char-grouping_1.html (786 KB)
+render-pdf-disable-char-grouping_2.html (513 KB)
+render-pdf-disable-char-grouping_3.html (543 KB)
+render-pdf-disable-char-grouping_4.html (153 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfDisableCharGrouping/render-pdf-disable-char-grouping.zip)
 {{< /tab >}}
@@ -734,7 +734,7 @@ using (var viewer = new Viewer("sample.pdf"))
 {
     // Create a PNG image for each PDF page.
     // {0} is replaced with the current page number in the image name.
-    var viewOptions = new PngViewOptions("output_{0}.png");
+    var viewOptions = new PngViewOptions("render-pdf-with-comments_{0}.png");
     // Enable comments rendering.
     viewOptions.RenderComments = true;
     viewer.View(viewOptions);
@@ -752,7 +752,7 @@ Module Program
         Using viewer = New Viewer("sample.pdf")
             ' Create a PNG image for each PDF page.
             ' {0} is replaced with the current page number in the image name.
-            Dim viewOptions = New PngViewOptions("output_{0}.png")
+            Dim viewOptions = New PngViewOptions("render-pdf-with-comments_{0}.png")
             ' Enable comments rendering.
             viewOptions.RenderComments = True
             viewer.View(viewOptions)
@@ -768,10 +768,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-with-comments.zip" >}}  
 ```text
-output_1.png (961 KB)
-output_2.png (401 KB)
-output_3.png (425 KB)
-output_4.png (63 KB)
+render-pdf-with-comments_1.png (976 KB)
+render-pdf-with-comments_2.png (406 KB)
+render-pdf-with-comments_3.png (427 KB)
+render-pdf-with-comments_4.png (64 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfWithComments/render-pdf-with-comments.zip)
 {{< /tab >}}
@@ -953,7 +953,7 @@ using GroupDocs.Viewer.Options;
 
 using (Viewer viewer = new Viewer("sample.oxps"))
 {
-    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("render-xps-skip-font-license-check_{0}.html");
     viewOptions.PdfOptions.DisableFontLicenseVerifications = true;
     viewer.View(viewOptions);
 }
@@ -968,7 +968,7 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         Using viewer As Viewer = New Viewer("sample.oxps")
-            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-xps-skip-font-license-check_{0}.html")
             viewOptions.PdfOptions.DisableFontLicenseVerifications = True
             viewer.View(viewOptions)
         End Using
@@ -983,11 +983,11 @@ End Module
 {{< /tab >}}
 {{< tab "render-xps-skip-font-license-check.zip" >}}  
 ```text
-p_1.html (734 KB)
-p_2.html (114 KB)
-p_3.html (143 KB)
-p_4.html (727 KB)
-p_5.html (88 KB)
+render-xps-skip-font-license-check_1.html (734 KB)
+render-xps-skip-font-license-check_2.html (114 KB)
+render-xps-skip-font-license-check_3.html (142 KB)
+render-xps-skip-font-license-check_4.html (727 KB)
+render-xps-skip-font-license-check_5.html (89 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderXpsSkipFontLicenseCheck/render-xps-skip-font-license-check.zip)
 {{< /tab >}}
@@ -1010,7 +1010,7 @@ using GroupDocs.Viewer.Options;
 
 using (Viewer viewer = new Viewer("sample.pdf"))
 {
-    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-images-in-svg_{0}.html");
     viewOptions.PdfOptions.WrapImagesInSvg = true;
 
     viewer.View(viewOptions);
@@ -1026,7 +1026,7 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         Using viewer As Viewer = New Viewer("sample.pdf")
-            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-images-in-svg_{0}.html")
             viewOptions.PdfOptions.WrapImagesInSvg = True
         
             viewer.View(viewOptions)
@@ -1042,10 +1042,10 @@ End Module
 {{< /tab >}}
 {{< tab "render-pdf-images-in-svg.zip" >}}  
 ```text
-p_1.html (1429 KB)
-p_2.html (1432 KB)
-p_3.html (751 KB)
-p_4.html (67 KB)
+render-pdf-images-in-svg_1.html (1428 KB)
+render-pdf-images-in-svg_2.html (2799 KB)
+render-pdf-images-in-svg_3.html (751 KB)
+render-pdf-images-in-svg_4.html (67 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfImagesInSvg/render-pdf-images-in-svg.zip)
 {{< /tab >}}
@@ -1078,7 +1078,7 @@ using GroupDocs.Viewer.Options;
 
 using (Viewer viewer = new Viewer("copy_protected.pdf"))
 {
-    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-disable-copy-protection_{0}.html");
     viewOptions.PdfOptions.DisableCopyProtection = true;
 
     viewer.View(viewOptions);
@@ -1094,7 +1094,7 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         Using viewer As Viewer = New Viewer("copy_protected.pdf")
-            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-disable-copy-protection_{0}.html")
             viewOptions.PdfOptions.DisableCopyProtection = True
         
             viewer.View(viewOptions)
@@ -1108,11 +1108,11 @@ End Module
 `copy_protected.pdf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-pdf-documents/copy_protected.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "p_1.html" >}}  
+{{< tab "render-pdf-disable-copy-protection_1.html" >}}  
 ```text
 HTML file (92 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfDisableCopyProtection/p_1.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfDisableCopyProtection/render-pdf-disable-copy-protection_1.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -1142,7 +1142,7 @@ using GroupDocs.Viewer.Options;
 LoadOptions loadOptions = new LoadOptions();
 loadOptions.TryRepair = true;
 
-PngViewOptions viewOptions = new PngViewOptions();
+PngViewOptions viewOptions = new PngViewOptions("repair-corrupted-pdf_{0}.png");
 
 using (Viewer viewer = new Viewer("corrupted.pdf", loadOptions))
 {    
@@ -1161,7 +1161,7 @@ Module Program
         Dim loadOptions As New LoadOptions()
         loadOptions.TryRepair = True
 
-        Dim viewOptions As New PngViewOptions()
+        Dim viewOptions As New PngViewOptions("repair-corrupted-pdf_{0}.png")
 
         Using viewer As New Viewer("corrupted.pdf", loadOptions)
             viewer.View(viewOptions)
@@ -1177,9 +1177,9 @@ End Module
 {{< /tab >}}
 {{< tab "repair-corrupted-pdf.zip" >}}  
 ```text
-p_1.png (130 KB)
-p_2.png (129 KB)
-p_3.png (130 KB)
+repair-corrupted-pdf_1.png (130 KB)
+repair-corrupted-pdf_2.png (130 KB)
+repair-corrupted-pdf_3.png (131 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RepairCorruptedPdf/repair-corrupted-pdf.zip)
 {{< /tab >}}
@@ -1206,7 +1206,7 @@ FontSettings.SetFontSources(fontSource);
 
 using (Viewer viewer = new Viewer("input.ofd"))
 {
-    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    HtmlViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("render-ofd-document_{0}.html");
     viewer.View(viewOptions);
 }
 ```
@@ -1224,7 +1224,7 @@ Dim fontSource As FolderFontSource = New FolderFontSource(SimSunFolderPath, Sear
 FontSettings.SetFontSources(fontSource)
 
 Using viewer As Viewer = New Viewer("input.ofd")
-	Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+	Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-ofd-document_{0}.html")
 	viewer.View(viewOptions)
 End Using
 ```
@@ -1247,9 +1247,9 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Preparing output options
-PngViewOptions pngOpt = new PngViewOptions();
+PngViewOptions pngOpt = new PngViewOptions("render-pdf-popup-annotations_{0}.png");
 JpgViewOptions jpegOpt = new JpgViewOptions();
-HtmlViewOptions htmlEmbeddedOpt = HtmlViewOptions.ForEmbeddedResources();
+HtmlViewOptions htmlEmbeddedOpt = HtmlViewOptions.ForEmbeddedResources("render-pdf-popup-annotations_{0}.html");
 
 // Enabling "RenderNotes" for all options
 pngOpt.RenderNotes = jpegOpt.RenderNotes = htmlEmbeddedOpt.RenderNotes = true;
@@ -1271,9 +1271,9 @@ Imports GroupDocs.Viewer.Options
 ' ...
 
 ' Preparing output options
-Dim pngOpt As PngViewOptions = New PngViewOptions()
+Dim pngOpt As PngViewOptions = New PngViewOptions("render-pdf-popup-annotations_{0}.png")
 Dim jpegOpt As JpgViewOptions = New JpgViewOptions()
-Dim htmlEmbeddedOpt As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources()
+Dim htmlEmbeddedOpt As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-pdf-popup-annotations_{0}.html")
 
 ' Enabling "RenderNotes" for all options
 pngOpt.RenderNotes = jpegOpt.RenderNotes = htmlEmbeddedOpt.RenderNotes = True
@@ -1294,16 +1294,16 @@ End Using
 {{< /tab >}}
 {{< tab "render-pdf-popup-annotations.zip" >}}  
 ```text
-p_1.html (769 KB)
 p_1.jpg (279 KB)
-p_1.png (961 KB)
-p_2.html (597 KB)
 p_2.jpg (250 KB)
-p_2.png (420 KB)
-p_3.html (496 KB)
 p_3.jpg (223 KB)
-p_3.png (425 KB)
-p_4.html (114 KB)
+p_4.jpg (129 KB)
+render-pdf-popup-annotations_1.html (769 KB)
+render-pdf-popup-annotations_1.png (976 KB)
+render-pdf-popup-annotations_2.html (597 KB)
+render-pdf-popup-annotations_2.png (426 KB)
+render-pdf-popup-annotations_3.html (496 KB)
+render-pdf-popup-annotations_3.png (427 KB)
 [TRUNCATED] (12 files total)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/RenderPdfPopupAnnotations/render-pdf-popup-annotations.zip)

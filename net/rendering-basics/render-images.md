@@ -92,7 +92,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("vector-image.svg"))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-image-to-html.html");
     viewer.View(viewOptions);
 }
 ```
@@ -107,7 +107,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("vector-image.svg")
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-image-to-html.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -119,11 +119,11 @@ End Module
 `vector-image.svg` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-images/vector-image.svg) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.html" >}}  
+{{< tab "render-image-to-html.html" >}}  
 ```text
 HTML file (1.3 MB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderImageToHtml/output.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderImageToHtml/render-image-to-html.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -146,7 +146,7 @@ using (var viewer = new Viewer("vector-image.svg"))
 {
     // Specify the HTML file name and location of external resources.
     // {0} is replaced with the resource name in the output file name.
-    var viewOptions = HtmlViewOptions.ForExternalResources("output.html", "output/resource_{0}", "output/resource_{0}");
+    var viewOptions = HtmlViewOptions.ForExternalResources("render-image-to-html-external.html", "output/resource_{0}", "output/resource_{0}");
     viewer.View(viewOptions);
 }
 ```
@@ -162,7 +162,7 @@ Module Program
         Using viewer = New Viewer("vector-image.svg")
             ' Specify the HTML file name and location of external resources.
             ' {0} is replaced with the resource name in the output file name.
-            Dim viewOptions = HtmlViewOptions.ForExternalResources("output.html", "output/resource_{0}",    "output/resource_{0}")
+            Dim viewOptions = HtmlViewOptions.ForExternalResources("render-image-to-html-external.html", "output/resource_{0}",    "output/resource_{0}")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -176,8 +176,8 @@ End Module
 {{< /tab >}}
 {{< tab "render-image-to-html-external.zip" >}}  
 ```text
-output.html (269 bytes)
 output/resource_1 (5 KB)
+render-image-to-html-external.html (269 bytes)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderImageToHtmlExternal/render-image-to-html-external.zip)
 {{< /tab >}}
@@ -248,7 +248,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("vector-image.svg"))
 {
     // Create a PNG image.
-    var viewOptions = new PngViewOptions("output.png");
+    var viewOptions = new PngViewOptions("render-image-to-png.png");
     // Set width and height.
     viewOptions.Width = 1600;
     viewOptions.Height = 900;
@@ -266,7 +266,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("vector-image.svg")
             ' Create a PNG image.
-            Dim viewOptions = New PngViewOptions("output.png")
+            Dim viewOptions = New PngViewOptions("render-image-to-png.png")
             ' Set width and height.
             viewOptions.Width = 1600
             viewOptions.Height = 900
@@ -281,11 +281,11 @@ End Module
 `vector-image.svg` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-images/vector-image.svg) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.png" >}}  
+{{< tab "render-image-to-png.png" >}}  
 ```text
 Binary file (PNG, 247 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderImageToPng/output.png)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderImageToPng/render-image-to-png.png)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -365,19 +365,22 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Specify a folder that stores custom fonts used in a PSD file.
-System.IO.Directory.CreateDirectory("custom_fonts_folder");
+System.IO.Directory.CreateDirectory("custom-fonts-folder");
 // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.
-var fontSource = new FolderFontSource("custom_fonts_folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
+var fontSource = new FolderFontSource("custom-fonts-folder", GroupDocs.Viewer.Fonts.SearchOption.AllFolders);
 FontSettings.SetFontSources(fontSource);
 
 using (var viewer = new Viewer("sample.psd"))
 {
     // Convert a PSD file to PNG.
-    var viewOptions = new PngViewOptions("output.png");
+    var viewOptions = new PngViewOptions("render-psd-with-custom-fonts.png");
     // Specify the default font that should be used to replace missing fonts.
     viewOptions.DefaultFontName = "Arial";
     viewer.View(viewOptions);
 }
+
+// Reset font sources to default ones after rendering is complete.
+FontSettings.ResetFontSources();
 ```
 {{< /tab >}}
 {{< tab "VB.NET">}}
@@ -390,17 +393,20 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         ' Specify a folder that stores custom fonts used in a PSD file.
-        System.IO.Directory.CreateDirectory("custom_fonts_folder")
-        Dim fontSource = New FolderFontSource("custom_fonts_folder", SearchOption.AllFolders)
+        System.IO.Directory.CreateDirectory("custom-fonts-folder")
+        Dim fontSource = New FolderFontSource("custom-fonts-folder", SearchOption.AllFolders)
         FontSettings.SetFontSources(fontSource)
     
         Using viewer = New Viewer("sample.psd")
             ' Convert a PSD file to PNG.
-            Dim viewOptions = New PngViewOptions("output.png")
+            Dim viewOptions = New PngViewOptions("render-psd-with-custom-fonts.png")
             ' Specify the default font that should be used to replace missing fonts.
             viewOptions.DefaultFontName = "Arial"
             viewer.View(viewOptions)
         End Using
+
+        ' Reset font sources to default ones after rendering is complete.
+        FontSettings.ResetFontSources()
     End Sub
 End Module
 ```
@@ -409,12 +415,6 @@ End Module
 {{< tab-text >}}
 `sample.psd` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-images/sample.psd) to download it.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "output.png" >}}  
-```text
-Binary file (PNG, 623 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-images/RenderPsdWithCustomFonts/output.png)
 {{< /tab >}}
 {{< /tabs >}}
 
