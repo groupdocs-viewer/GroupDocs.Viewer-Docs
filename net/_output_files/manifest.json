@@ -17,7 +17,7 @@
     "type": "text",
     "file": "cache-rendering-results.txt",
     "path": "developer-guide/caching-results/_index/CacheRenderingResults/cache-rendering-results.txt",
-    "preview": "Time taken on first call to View method 1253 (ms).\nTime taken on second call to View method 18 (ms).",
+    "preview": "Time taken on first call to View method 1290 (ms).\nTime taken on second call to View method 14 (ms).",
     "function": "CacheRenderingResults"
   },
   "get-used-fonts": {
@@ -1108,56 +1108,6 @@
     "path": "rendering-basics/render-images/RenderImageToJpg/output.jpg",
     "preview": "Binary file (JPG, 141 KB)",
     "function": "RenderImageToJpg"
-  },
-  "render-nsf-to-html": {
-    "type": "file",
-    "file": "output.html",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfToHtml/output.html",
-    "preview": "<!doctype html><html class='gdv-mail-storage-html' lang='en'><head><meta charset = 'utf-8'><meta name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no'><title></title><style>section {display:none; background-color:white; position: fixed; top: 0px; left: 26%; height: 100%; width: 74%; overflow-y: scroll;} \n.gdv-body::-webkit-scrollbar{display:none;}\n.gdv-mail-storage-empty-folder {text-align: center;}\n.gdv-mail-storage-folder:hover {background-color: #E4E5E6;}\ndiv.gdv-mai\n[TRUNCATED]",
-    "function": "RenderNsfToHtml"
-  },
-  "render-nsf-to-pdf": {
-    "type": "file",
-    "file": "output.pdf",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfToPdf/output.pdf",
-    "preview": "Binary file (PDF, 397 KB)",
-    "function": "RenderNsfToPdf"
-  },
-  "render-nsf-to-png": {
-    "type": "zip",
-    "file": "render-nsf-to-png.zip",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfToPng/render-nsf-to-png.zip",
-    "contents": [
-      "output_1.png",
-      "output_2.png"
-    ],
-    "preview": "output_1.png (46 KB)\noutput_2.png (111 KB)",
-    "function": "RenderNsfToPng"
-  },
-  "render-nsf-to-jpg": {
-    "type": "zip",
-    "file": "render-nsf-to-jpg.zip",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfToJpg/render-nsf-to-jpg.zip",
-    "contents": [
-      "output_1.jpg",
-      "output_2.jpg"
-    ],
-    "preview": "output_1.jpg (40 KB)\noutput_2.jpg (88 KB)",
-    "function": "RenderNsfToJpg"
-  },
-  "render-nsf-with-max-items": {
-    "type": "file",
-    "file": "render-nsf-with-max-items_1.html",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfWithMaxItems/render-nsf-with-max-items_1.html",
-    "preview": "<!doctype html><html class='gdv-mail-storage-html' lang='en'><head><meta charset = 'utf-8'><meta name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no'><title></title><style>section {display:none; background-color:white; position: fixed; top: 0px; left: 26%; height: 100%; width: 74%; overflow-y: scroll;} \n.gdv-body::-webkit-scrollbar{display:none;}\n.gdv-mail-storage-empty-folder {text-align: center;}\n.gdv-mail-storage-folder:hover {background-color: #E4E5E6;}\ndiv.gdv-mai\n[TRUNCATED]",
-    "function": "RenderNsfWithMaxItems"
-  },
-  "render-nsf-with-filters": {
-    "type": "file",
-    "file": "render-nsf-with-filters_1.html",
-    "path": "rendering-basics/render-lotus-notes-files/RenderNsfWithFilters/render-nsf-with-filters_1.html",
-    "preview": "<!doctype html><html class='gdv-mail-storage-html' lang='en'><head><meta charset = 'utf-8'><meta name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no'><title></title><style>section {display:none; background-color:white; position: fixed; top: 0px; left: 26%; height: 100%; width: 74%; overflow-y: scroll;} \n.gdv-body::-webkit-scrollbar{display:none;}\n.gdv-mail-storage-empty-folder {text-align: center;}\n.gdv-mail-storage-folder:hover {background-color: #E4E5E6;}\ndiv.gdv-mai\n[TRUNCATED]",
-    "function": "RenderNsfWithFilters"
   },
   "render-project-to-html": {
     "type": "file",
