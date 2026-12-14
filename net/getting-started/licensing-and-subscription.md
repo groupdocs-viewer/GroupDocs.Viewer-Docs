@@ -74,25 +74,33 @@ The following code snippet shows how to set a license from file:
 {{< tab "C#" >}}
 
 ```csharp
+using System.IO;
 using GroupDocs.Viewer;
 // ...
 
 string licensePath = "GroupDocs.Viewer.lic";
-License license = new License();
-license.SetLicense(licensePath);
+if (File.Exists(licensePath))
+{
+    License license = new License();
+    license.SetLicense(licensePath);
+}
+
 ```
 
 {{< /tab >}}
 {{< tab "VB.NET">}}
 ```vb
+Imports System.IO
 Imports GroupDocs.Viewer
 ' ...
 
 Module Program
     Sub Main(args As String())
         Dim licensePath As String = "GroupDocs.Viewer.lic"
-        Dim license As License = New License()
-        license.SetLicense(licensePath)
+        If File.Exists(licensePath) Then
+            Dim license As License = New License()
+            license.SetLicense(licensePath)
+        End If
     End Sub
 End Module
 ```
@@ -112,10 +120,13 @@ using GroupDocs.Viewer;
 // ...
 
 string licensePath = "GroupDocs.Viewer.lic";
-using (FileStream fileStream = File.OpenRead(licensePath))
+if (File.Exists(licensePath))
 {
-    License license = new License();
-    license.SetLicense(fileStream);
+    using (FileStream fileStream = File.OpenRead(licensePath))
+    {
+        License license = new License();
+        license.SetLicense(fileStream);
+    }
 }
 ```
 
@@ -129,11 +140,12 @@ Imports GroupDocs.Viewer
 Module Program
     Sub Main(args As String())
         Dim licensePath As String = "GroupDocs.Viewer.lic"
-    
-        Using fileStream As FileStream = File.OpenRead(licensePath)
-            Dim license As License = New License()
-            license.SetLicense(fileStream)
-        End Using
+        If File.Exists(licensePath) Then
+            Using fileStream As FileStream = File.OpenRead(licensePath)
+                Dim license As License = New License()
+                license.SetLicense(fileStream)
+            End Using
+        End If
     End Sub
 End Module
 ```
@@ -155,6 +167,11 @@ using GroupDocs.Viewer;
 
 string publicKey = ""; // Your public license key
 string privateKey = ""; // Your private license key
+
+if (String.IsNullOrEmpty(publicKey) || String.IsNullOrEmpty(privateKey))
+{
+    return;
+}
 
 Metered metered = new Metered();
 metered.SetMeteredKey(publicKey, privateKey);
@@ -178,7 +195,11 @@ Module Program
     Sub Main(args As String())
         Dim publicKey As String = "" ' Your public license key
         Dim privateKey As String = "" ' Your private license key
-    
+
+        If String.IsNullOrEmpty(publicKey) OrElse String.IsNullOrEmpty(privateKey) Then
+            Return
+        End If
+
         Dim metered As Metered = New Metered()
         metered.SetMeteredKey(publicKey, privateKey)
     
@@ -208,22 +229,31 @@ The following code snippet shows how to use the embedded license:
 {{< tabs "licensing-apply-from-embedded-resource">}}
 {{< tab "C#" >}}
 ```csharp
+using System;
 using GroupDocs.Viewer;
 // ...
 
-License license = new License();
-license.SetLicense("GroupDocs.Viewer.lic");
+string embedded = ""; //Your embedded resource
+if (!String.IsNullOrEmpty(embedded))
+{
+    License license = new License();
+    license.SetLicense(embedded);
+}
 ```
 {{< /tab >}}
 {{< tab "VB.NET">}}
 ```vb
+Imports System
 Imports GroupDocs.Viewer
 ' ...
 
 Module Program
     Sub Main(args As String())
-        Dim license As License = New License()
-        license.SetLicense("GroupDocs.Viewer.lic")
+        Dim embedded As String = "" 'Your embedded resource
+        If Not String.IsNullOrEmpty(embedded) Then
+            Dim license As License = New License()
+            license.SetLicense(embedded)
+        End If
     End Sub
 End Module
 ```
