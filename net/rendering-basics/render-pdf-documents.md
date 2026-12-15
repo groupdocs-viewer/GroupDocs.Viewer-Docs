@@ -1221,17 +1221,26 @@ using (Viewer viewer = new Viewer(ofd_path))
 {{< /tab >}}
 {{< tab "VB.NET">}}
 ```vb
+Imports System.IO
 Imports GroupDocs.Viewer
 Imports GroupDocs.Viewer.Options
 Imports GroupDocs.Viewer.Fonts
 ' ...
 
+' ...
+
 ' Put a SimSun.ttf to folder
 Dim SimSunFolderPath As String = "full-valid-path\folder-with-SimSun-inside"
-Dim fontSource As FolderFontSource = New FolderFontSource(SimSunFolderPath, SearchOption.TopFolderOnly)
+Dim ofd_path As String = "input.ofd"
+
+If Not Directory.Exists(SimSunFolderPath) OrElse Not File.Exists(ofd_path) Then
+    Return
+End If
+
+Dim fontSource As FolderFontSource = New FolderFontSource(SimSunFolderPath, Fonts.SearchOption.TopFolderOnly)
 FontSettings.SetFontSources(fontSource)
 
-Using viewer As Viewer = New Viewer("input.ofd")
+Using viewer As Viewer = New Viewer(ofd_path)
 	Dim viewOptions As HtmlViewOptions = HtmlViewOptions.ForEmbeddedResources("render-ofd-document_{0}.html")
 	viewer.View(viewOptions)
 End Using

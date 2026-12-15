@@ -395,6 +395,9 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
+        ' PSD files are supported only on .NET Framework.
+        Return ' Remove this statement once you have provided the paths to your folders and files.
+
         ' Specify a folder that stores custom fonts used in a PSD file.
         System.IO.Directory.CreateDirectory("custom-fonts-folder")
         Dim fontSource = New FolderFontSource("custom-fonts-folder", SearchOption.AllFolders)

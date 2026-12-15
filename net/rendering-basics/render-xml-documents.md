@@ -106,6 +106,11 @@ using (Viewer viewer = new Viewer(xmlContent, loadOpts))
 {{< /tab >}}
 {{< tab "VB.NET">}}
 ```vb
+Dim xmlContent As String = ""
+If String.IsNullOrEmpty(xmlContent) Then
+    Return
+End If
+
 Dim loadOpts As LoadOptions = New LoadOptions(FileType.XML)
 loadOpts.Encoding = System.Text.Encoding.ASCII
 Using viewer As New Viewer(xmlContent, loadOpts)
