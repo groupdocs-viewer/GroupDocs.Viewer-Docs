@@ -90,6 +90,12 @@ By default GroupDocs.Viewer uses it. But there is a possibility to override this
 {{< tabs "load-xml-with-encoding">}}
 {{< tab "C#" >}}
 ```csharp
+var xmlContent = "";
+if (string.IsNullOrEmpty(xmlContent))
+{
+    return;
+}
+
 LoadOptions loadOpts = new LoadOptions(FileType.XML);
 loadOpts.Encoding = System.Text.Encoding.ASCII;
 using (Viewer viewer = new Viewer(xmlContent, loadOpts))

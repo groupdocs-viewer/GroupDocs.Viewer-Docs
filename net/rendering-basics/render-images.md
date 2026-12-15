@@ -364,6 +364,9 @@ using GroupDocs.Viewer.Fonts;
 using GroupDocs.Viewer.Options;
 // ...
 
+// PSD files are supported only on .NET Framework.
+return;// Remove this statement once you have provided the paths to your folders and files.
+
 // Specify a folder that stores custom fonts used in a PSD file.
 System.IO.Directory.CreateDirectory("custom-fonts-folder");
 // SearchOption is named in full: System.IO, which .NET 6+ projects import by default, has one too.

@@ -30,8 +30,10 @@ To convert an NSF file to HTML, call the [HtmlViewOptions.ForEmbeddedResources](
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
    // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html");
@@ -73,8 +75,10 @@ Create a [PdfViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
     // Create a PDF file.
     var viewOptions = new PdfViewOptions("output.pdf");
@@ -116,8 +120,10 @@ Create a [PngViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
     // Convert the NSF file to PNG.
     // {0} is replaced with the page numbers in the output image names.
@@ -167,8 +173,10 @@ Create a [JpgViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
     // Convert the NSF file to JPEG.
     // {0} is replaced with the page numbers in the output image names.
@@ -229,8 +237,10 @@ The following example demonstrates how to specify the maximum number of items to
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
     // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html");
@@ -285,8 +295,10 @@ The following code sample filters messages in an NSF file before rendering this 
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nfsFilePath = "your.nsf";
+if(!System.IO.File.Exists(nfsFilePath)){ return;}
 
-using (var viewer = new Viewer("your.nsf"))
+using (var viewer = new Viewer(nfsFilePath))
 {
     // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-filters_{0}.html");
