@@ -57,13 +57,13 @@ End Module
 {{< /tab >}}
 {{< tab "order_form.pdf" >}}
 {{< tab-text >}}
-`order_form.pdf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-content/optimization-pdf-remove-fields/order_form.pdf) to download it.
+`order_form.pdf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-content/optimization-pdf-remove-fields/order_form.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "output.pdf" >}}  
 ```text
 Binary file (PDF, 207 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-content/optimization-pdf-remove-fields/RemoveFormFields/output.pdf)
+[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-content/optimization-pdf-remove-fields/RemoveFormFields/output.pdf)
 {{< /tab >}}
 {{< /tabs >}}

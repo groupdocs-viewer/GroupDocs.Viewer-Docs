@@ -54,13 +54,13 @@ End Module
 {{< /tab >}}
 {{< tab "sample.docx" >}}
 {{< tab-text >}}
-`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-for-web/sample.docx) to download it.
+`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-for-web/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "output.pdf" >}}  
 ```text
 Binary file (PDF, 719 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-for-web/OptimizePdfForWeb/output.pdf)
+[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-for-web/OptimizePdfForWeb/output.pdf)
 {{< /tab >}}
 {{< /tabs >}}

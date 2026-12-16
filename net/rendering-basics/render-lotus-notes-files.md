@@ -30,10 +30,10 @@ To convert an NSF file to HTML, call the [HtmlViewOptions.ForEmbeddedResources](
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
    // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html");
@@ -49,10 +49,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
             Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html")
             viewer.View(viewOptions)
@@ -78,10 +78,10 @@ Create a [PdfViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create a PDF file.
     var viewOptions = new PdfViewOptions("output.pdf");
@@ -97,10 +97,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Create a PDF file.
             Dim viewOptions = New PdfViewOptions("output.pdf")
             viewer.View(viewOptions)
@@ -126,10 +126,10 @@ Create a [PngViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Convert the NSF file to PNG.
     // {0} is replaced with the page numbers in the output image names.
@@ -149,10 +149,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Convert the NSF file to PNG.
             ' {0} is replaced with the page numbers in the output image names.
             Dim viewOptions = New PngViewOptions("output_{0}.png")
@@ -182,10 +182,10 @@ Create a [JpgViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Convert the NSF file to JPEG.
     // {0} is replaced with the page numbers in the output image names.
@@ -205,10 +205,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Convert the NSF file to JPEG.
             ' {0} is replaced with the page numbers in the output image names.
             Dim viewOptions = New JpgViewOptions("output_{0}.jpg")
@@ -249,10 +249,10 @@ The following example demonstrates how to specify the maximum number of items to
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html");
@@ -270,10 +270,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
             Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html")
             ' Specify the maximum items to render.
@@ -310,10 +310,10 @@ The following code sample filters messages in an NSF file before rendering this 
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
-string nfsFilePath = "your.nsf";
-if(!System.IO.File.Exists(nfsFilePath)){ return;}
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer(nfsFilePath))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-filters_{0}.html");
@@ -332,10 +332,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Dim nfsFilePath As String = "your.nsf"
-        If Not System.IO.File.Exists(nfsFilePath) Then Return
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
 
-        Using viewer = New Viewer(nfsFilePath)
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
             Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-filters_{0}.html")
             ' Set filters.

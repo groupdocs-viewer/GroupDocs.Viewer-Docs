@@ -57,13 +57,13 @@ End Module
 {{< /tab >}}
 {{< tab "sample.docx" >}}
 {{< tab-text >}}
-`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-convert-grayscale/sample.docx) to download it.
+`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-convert-grayscale/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "output.pdf" >}}  
 ```text
 Binary file (PDF, 1.3 MB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-convert-grayscale/ConvertToGrayscale/output.pdf)
+[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-convert-grayscale/ConvertToGrayscale/output.pdf)
 {{< /tab >}}
 {{< /tabs >}}

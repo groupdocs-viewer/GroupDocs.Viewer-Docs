@@ -58,13 +58,13 @@ End Module
 {{< /tab >}}
 {{< tab "invoice.xlsx" >}}
 {{< tab-text >}}
-`invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-spreadsheets/invoice.xlsx) to download it.
+`invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-spreadsheets/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "output.pdf" >}}  
 ```text
 Binary file (PDF, 34 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-spreadsheets/OptimizeSpreadsheets/output.pdf)
+[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-spreadsheets/OptimizeSpreadsheets/output.pdf)
 {{< /tab >}}
 {{< /tabs >}}

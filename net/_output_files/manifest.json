@@ -55,7 +55,7 @@
   "load-document-from-stream": {
     "type": "zip",
     "file": "load-document-from-stream.zip",
-    "path": "developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip",
+    "path": "developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip",
     "contents": [
       "p_1.html",
       "p_2.html",
@@ -69,7 +69,7 @@
   "load-document-from-url": {
     "type": "zip",
     "file": "load-document-from-url.zip",
-    "path": "developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip",
+    "path": "developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip",
     "contents": [
       "p_1.html",
       "p_2.html",
@@ -392,70 +392,70 @@
   "optimize-pdf-for-web": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-for-web/OptimizePdfForWeb/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-for-web/OptimizePdfForWeb/output.pdf",
     "preview": "Binary file (PDF, 719 KB)",
     "function": "OptimizePdfForWeb"
   },
   "optimize-pdf-resources": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-resources/OptimizePdfResources/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-resources/OptimizePdfResources/output.pdf",
     "preview": "Binary file (PDF, 719 KB)",
     "function": "OptimizePdfResources"
   },
   "optimize-spreadsheets": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-spreadsheets/OptimizeSpreadsheets/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-spreadsheets/OptimizeSpreadsheets/output.pdf",
     "preview": "Binary file (PDF, 34 KB)",
     "function": "OptimizeSpreadsheets"
   },
   "remove-annotations": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-content/optimization-pdf-remove-annotations/RemoveAnnotations/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-content/optimization-pdf-remove-annotations/RemoveAnnotations/output.pdf",
     "preview": "Binary file (PDF, 207 KB)",
     "function": "RemoveAnnotations"
   },
   "remove-form-fields": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-content/optimization-pdf-remove-fields/RemoveFormFields/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-content/optimization-pdf-remove-fields/RemoveFormFields/output.pdf",
     "preview": "Binary file (PDF, 207 KB)",
     "function": "RemoveFormFields"
   },
   "subset-fonts": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-fonts/optimization-pdf-subset-fonts/SubsetFonts/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-fonts/optimization-pdf-subset-fonts/SubsetFonts/output.pdf",
     "preview": "Binary file (PDF, 772 KB)",
     "function": "SubsetFonts"
   },
   "convert-to-grayscale": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-convert-grayscale/ConvertToGrayscale/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-convert-grayscale/ConvertToGrayscale/output.pdf",
     "preview": "Binary file (PDF, 1.3 MB)",
     "function": "ConvertToGrayscale"
   },
   "reduce-image-quality": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-reduce-image-quality/ReduceImageQuality/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-reduce-image-quality/ReduceImageQuality/output.pdf",
     "preview": "Binary file (PDF, 483 KB)",
     "function": "ReduceImageQuality"
   },
   "set-max-resolution": {
     "type": "file",
     "file": "output.pdf",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-set-max-resolution/SetMaxResolution/output.pdf",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-set-max-resolution/SetMaxResolution/output.pdf",
     "preview": "Binary file (PDF, 189 KB)",
     "function": "SetMaxResolution"
   },
   "remove-unused-resources": {
     "type": "zip",
     "file": "remove-unused-resources.zip",
-    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip",
+    "path": "developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip",
     "contents": [
       "output1.pdf",
       "output2.pdf"

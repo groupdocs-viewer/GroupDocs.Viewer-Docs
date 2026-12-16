@@ -37,7 +37,7 @@
       "width": 794,
       "height": 1123
     },
-    "_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip": {
+    "_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip": {
       "id": "1be8486ba3170a7b.html",
       "pages": 5,
       "total": 5,
@@ -45,7 +45,7 @@
       "width": 794,
       "height": 1123
     },
-    "_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip": {
+    "_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip": {
       "id": "87ca45115bcfafbf.html",
       "pages": 3,
       "total": 3,
@@ -201,7 +201,7 @@
       "width": 816,
       "height": 1056
     },
-    "_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip": {
+    "_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip": {
       "id": "39a0696956e86d04.zip",
       "skip": "not pages"
     },
@@ -1089,7 +1089,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/sample.docx": {
+    "_sample_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1233,7 +1233,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-for-web/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-for-web/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1241,7 +1241,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-resources/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-resources/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1249,7 +1249,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimization-pdf-spreadsheets/invoice.xlsx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimization-pdf-spreadsheets/invoice.xlsx": {
       "id": "4129dc1ee384f855.xlsx",
       "pages": 3,
       "total": 3,
@@ -1257,7 +1257,7 @@
       "width": 1056,
       "height": 816
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-fonts/optimization-pdf-subset-fonts/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-fonts/optimization-pdf-subset-fonts/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1265,7 +1265,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-convert-grayscale/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-convert-grayscale/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1273,7 +1273,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-reduce-image-quality/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-reduce-image-quality/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,
@@ -1281,7 +1281,7 @@
       "width": 595,
       "height": 841
     },
-    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/optimize-images/optimization-pdf-set-max-resolution/sample.docx": {
+    "_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/optimize-images/optimization-pdf-set-max-resolution/sample.docx": {
       "id": "e78a0a801c9fa012.docx",
       "pages": 5,
       "total": 5,

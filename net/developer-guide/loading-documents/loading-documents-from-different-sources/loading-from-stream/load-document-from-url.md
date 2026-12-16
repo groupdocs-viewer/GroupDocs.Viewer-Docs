@@ -90,6 +90,6 @@ p_1.html (319 KB)
 p_2.html (149 KB)
 p_3.html (1238 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip)
+[Download full output](/viewer/net/_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/load-document-from-url/LoadDocumentFromUrl/load-document-from-url.zip)
 {{< /tab >}}
 {{< /tabs >}}

@@ -79,7 +79,7 @@ End Module
 {{< /tab >}}
 {{< tab "sample.pdf" >}}
 {{< tab-text >}}
-`sample.pdf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/pdf-remove-unused-resources/sample.pdf) to download it.
+`sample.pdf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/pdf-remove-unused-resources/sample.pdf) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "remove-unused-resources.zip" >}}  
@@ -87,7 +87,7 @@ End Module
 output1.pdf (890 KB)
 output2.pdf (542 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip)
+[Download full output](/viewer/net/_output_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/pdf-remove-unused-resources/RemoveUnusedResources/remove-unused-resources.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -99,5 +99,5 @@ The sample file of this example is a catalog extract that was edited in place, s
 
 | File | Original size, bytes | `RemoveUnusedObjects`, bytes | `RemoveUnusedStreams`, bytes |
 | ---- | ------- | -------- | ------- |
-| [sample.pdf](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf-options/pdf-remove-unused-resources/sample.pdf) | 1 053 186 | 911 481 | 554 937 |
+| [sample.pdf](/viewer/net/_sample_files/developer-guide/rendering-documents/rendering-to-pdf/optimization-pdf/pdf-remove-unused-resources/sample.pdf) | 1 053 186 | 911 481 | 554 937 |
 

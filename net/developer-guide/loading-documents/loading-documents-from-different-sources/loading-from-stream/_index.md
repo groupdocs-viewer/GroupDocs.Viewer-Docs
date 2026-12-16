@@ -56,7 +56,7 @@ End Module
 {{< /tab >}}
 {{< tab "sample.docx" >}}
 {{< tab-text >}}
-`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/sample.docx) to download it.
+`sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
 {{< tab "load-document-from-stream.zip" >}}  
@@ -67,7 +67,7 @@ p_3.html (148 KB)
 p_4.html (1001 KB)
 p_5.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-documents-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip)
+[Download full output](/viewer/net/_output_files/developer-guide/loading-documents/loading-documents-from-different-sources/loading-from-stream/_index/LoadDocumentFromStream/load-document-from-stream.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
