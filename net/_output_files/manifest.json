@@ -17,7 +17,7 @@
     "type": "text",
     "file": "cache-rendering-results.txt",
     "path": "developer-guide/caching-results/_index/CacheRenderingResults/cache-rendering-results.txt",
-    "preview": "Time taken on first call to View method 1290 (ms).\nTime taken on second call to View method 14 (ms).",
+    "preview": "Time taken on first call to View method 1272 (ms).\nTime taken on second call to View method 18 (ms).",
     "function": "CacheRenderingResults"
   },
   "get-used-fonts": {
@@ -544,7 +544,7 @@
     "type": "text",
     "file": "get-text-coordinates.txt",
     "path": "developer-guide/rendering-documents/rendering-to-png-or-jpeg/image-viewer-get-text-coordinates/GetTextCoordinates/get-text-coordinates.txt",
-    "preview": "Page: 1\nText lines/words/characters:\nLine 'Harbor Lane Provisions - Annual Report 2025 | Page 1' X=341,103 Y=803,10099 198,2x8,8px with 10 word(s).\n\tWord 'Harbor' X=341,103 Y=803,10099 24,456x8,8px with 6 character(s).\n\t\tCharacter 'H' X=341,103 Y=803,101 5,776x8,8px.\n\t\tCharacter 'a' X=346,879 Y=803,101 4,448x8,8px.\n\t\tCharacter 'r' X=351,327 Y=803,101 2,664x8,8px.\n\t\tCharacter 'b' X=353,991 Y=803,101 4,448x8,8px.\n\t\tCharacter 'o' X=358,439 Y=803,101 4,448x8,8px.\n\t\tCharacter 'r' X=362,895 Y=803,101 \n[TRUNCATED]",
+    "preview": "Page: 1\nText lines/words/characters:\nLine 'Harbor Lane Provisions - Annual Report 2025 | Page 1' X=341,103 Y=803,10099 198,2x8,8px with 10 word(s).\n\tWord 'Harbor' X=341,103 Y=803,10099 24,456x8,8px with 6 character(s).\n\t\tCharacter 'H' X=341,103 Y=803,101 5,776x8,8px.\n\t\tCharacter 'a' X=346,879 Y=803,101 4,448x8,8px.\n\t\tCharacter 'r' X=351,327 Y=803,101 2,664x8,8px.\n\t\tCharacter 'b' X=353,991 Y=803,101 4,448x8,8px.\n\t\tCharacter 'o' X=358,439 Y=803,101 4,448x8,8px.\n[TRUNCATED]",
     "function": "GetTextCoordinates"
   },
   "limit-image-size-in-png-and-jpg": {
@@ -802,7 +802,7 @@
     "type": "file",
     "file": "render-cad-to-html.html",
     "path": "rendering-basics/render-cad-documents/render-cad-documents/RenderCadToHtml/render-cad-to-html.html",
-    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta charset=\"utf-8\" />\n    <title>Page-1</title>\n</head>\n<body>\n    <div id=\"main_image\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"body_-325020661_456777\" width=\"2000\" height=\"1195.8804931640625\"><g transform=\"matrix(0.4016969951738068 0 0 -0.4016969951738068 0.0072034453332773746 1195.8804931640625)\"><g><path d=\"M16.3720849123408\n[TRUNCATED]",
+    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta charset=\"utf-8\" />\n    <title>Page-1</title>\n</head>\n<body>\n    <div id=\"main_image\">\n[TRUNCATED]",
     "function": "RenderCadToHtml"
   },
   "render-cad-to-html-external": {
@@ -903,7 +903,7 @@
     "type": "file",
     "file": "Output-Page#1.html",
     "path": "rendering-basics/render-cad-documents/specify-rendering-options/SpecifyPerformanceMode/Output-Page#1.html",
-    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta charset=\"utf-8\" />\n    <title>Page-1</title>\n</head>\n<body>\n    <div id=\"main_image\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"body_-2031395107_233403\" width=\"1000\" height=\"597.94\"><g transform=\"matrix(0.201 0 0 -0.201 0.004 597.94)\"><g><path d=\"M16.372 414.081L4716.217 414.081L4716.217 2764.004L16.372 2764.004L16.372 414.081\"\n[TRUNCATED]",
+    "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <meta charset=\"utf-8\" />\n    <title>Page-1</title>\n</head>\n<body>\n    <div id=\"main_image\">\n[TRUNCATED]",
     "function": "SpecifyPerformanceMode"
   },
   "render-ebook-to-html": {
@@ -1462,7 +1462,7 @@
     "type": "text",
     "file": "extract-pdf-text.txt",
     "path": "rendering-basics/render-pdf-documents/ExtractPdfText/extract-pdf-text.txt",
-    "preview": "Extracted document text:\nAutumn Harvest 2026\nThe wholesale catalog for cafes, grocers and restaurants\nOur seasonal range is back, bigger than ever: a spiced roast from Northwind Coffee Roasters, apple\nbutter and cranberry relish from Orchard Row, a squash soup from Sunfield Kitchens and a fruit loaf\nbaked on the Quayside. Order by 15 October for delivery from the first week of November.\nHarbor Lane Provisions | 18 Quayside Road, Port Ellery | +1 555 0142 300\nCoffee & Tea\nRoasted for us by Northw\n[TRUNCATED]",
+    "preview": "Extracted document text:\nAutumn Harvest 2026\nThe wholesale catalog for cafes, grocers and restaurants\nOur seasonal range is back, bigger than ever: a spiced roast from Northwind Coffee Roasters, apple\nbutter and cranberry relish from Orchard Row, a squash soup from Sunfield Kitchens and a fruit loaf\nbaked on the Quayside. Order by 15 October for delivery from the first week of November.\nHarbor Lane Provisions | 18 Quayside Road, Port Ellery | +1 555 0142 300\nCoffee & Tea\n[TRUNCATED]",
     "function": "ExtractPdfText"
   },
   "render-xps-skip-font-license-check": {

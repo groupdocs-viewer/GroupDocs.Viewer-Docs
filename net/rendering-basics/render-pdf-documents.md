@@ -933,7 +933,6 @@ butter and cranberry relish from Orchard Row, a squash soup from Sunfield Kitche
 baked on the Quayside. Order by 15 October for delivery from the first week of November.
 Harbor Lane Provisions | 18 Quayside Road, Port Ellery | +1 555 0142 300
 Coffee & Tea
-Roasted for us by Northw
 [TRUNCATED]
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-pdf-documents/ExtractPdfText/extract-pdf-text.txt)
