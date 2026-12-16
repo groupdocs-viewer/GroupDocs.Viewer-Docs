@@ -25,7 +25,7 @@ The log contains the following three types of messages:
 
 The following code snippet shows how to log to a file using the [FileLogger](https://reference.groupdocs.com/net/viewer/groupdocs.viewer.logging/filelogger) class:
 
-{{< tabs "write-logs-to-file">}}
+{{< tabs "logging-write-to-file">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -34,7 +34,7 @@ using GroupDocs.Viewer.Options;
 // ...
 
 // Create logger and specify the output file.
-FileLogger fileLogger = new FileLogger("output.log");
+FileLogger fileLogger = new FileLogger("write-logs-to-file.log");
 
 // Create ViewerSettings and specify FileLogger.
 ViewerSettings viewerSettings = new ViewerSettings(fileLogger);
@@ -42,7 +42,7 @@ ViewerSettings viewerSettings = new ViewerSettings(fileLogger);
 // Render a document.
 using (Viewer viewer = new Viewer("sample.docx",viewerSettings))
 {
-    ViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("result.html");
+    ViewOptions viewOptions = HtmlViewOptions.ForEmbeddedResources("write-logs-to-file.html");
     viewer.View(viewOptions);
 }
 ```
@@ -57,14 +57,14 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         ' Create logger and specify the output file.
-        Dim fileLogger As FileLogger = New FileLogger("output.log")
+        Dim fileLogger As FileLogger = New FileLogger("write-logs-to-file.log")
     
         ' Create ViewerSettings and specify FileLogger.
         Dim viewerSettings As ViewerSettings = New ViewerSettings(fileLogger)
     
         ' Render a document.
         Using viewer As Viewer = New Viewer("sample.docx", viewerSettings)
-            Dim viewOptions As ViewOptions = HtmlViewOptions.ForEmbeddedResources("result.html")
+            Dim viewOptions As ViewOptions = HtmlViewOptions.ForEmbeddedResources("write-logs-to-file.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -76,21 +76,12 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.log" >}}  
+{{< tab "logging-write-to-file.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+write-logs-to-file.html (86 KB)
+write-logs-to-file.log (616 bytes)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToFile/output.log)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteToFile/logging-write-to-file.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -98,7 +89,7 @@ End Module
 
 The following code snippet shows how to log to the console using the [ConsoleLogger](https://reference.groupdocs.com/net/viewer/groupdocs.viewer.logging/consolelogger) class:
 
-{{< tabs "write-logs-to-console">}}
+{{< tabs "logging-write-to-console">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -149,21 +140,15 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "write-logs-to-console.txt" >}}  
+{{< tab "logging-write-to-console.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+p_1.html (253 KB)
+p_2.html (110 KB)
+p_3.html (148 KB)
+p_4.html (1001 KB)
+p_5.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsToConsole/write-logs-to-console.txt)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteToConsole/logging-write-to-console.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -177,7 +162,7 @@ To create a logger, implement the [ILogger](https://reference.groupdocs.com/net/
 
 The following code snippet shows how to implement a simple file logger:
 
-{{< tabs "write-logs-with-custom-logger">}}
+{{< tabs "logging-write-with-custom-logger">}}
 {{< tab "C#" >}}
 ```csharp
 using System;
@@ -204,7 +189,7 @@ using (Viewer viewer = new Viewer("sample.docx",viewerSettings))
 /// <summary>
 /// Writes log messages to a file.
 /// </summary>
-public class CustomLogger : ILogger
+internal class CustomLogger : ILogger
 {
     private readonly string _fileName;
 
@@ -303,7 +288,7 @@ Module Program
     ' <summary>
     ' Writes log messages to a file.
     ' </summary>
-    Public Class CustomLogger
+    Friend Class CustomLogger
         Implements ILogger
 
         Private ReadOnly _fileName As String
@@ -380,20 +365,11 @@ End Module
 `sample.docx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/developer-guide/logging/sample.docx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.log" >}}  
+{{< tab "logging-write-with-custom-logger.zip" >}}  
 ```text
-[TRACE] Rendering into HTML with embedded resources.
-[TRACE] Detecting file type by extension.
-[TRACE] File type detected successfully: Microsoft Word Open XML Document.
-[TRACE] Opening document.
-[TRACE] Document is loaded.
-[TRACE] Applying options.
-[TRACE] Converting page 1.
-[TRACE] Page 1 conversion completed.
-[TRACE] Converting page 2.
-[TRACE] Page 2 conversion completed.
-[TRUNCATED]
+output.log (616 bytes)
+result.html (86 KB)
 ```
-[Download full output](/viewer/net/_output_files/developer-guide/logging/WriteLogsWithCustomLogger/output.log)
+[Download full output](/viewer/net/_output_files/developer-guide/logging/LoggingWriteWithCustomLogger/logging-write-with-custom-logger.zip)
 {{< /tab >}}
 {{< /tabs >}}

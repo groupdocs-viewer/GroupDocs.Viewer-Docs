@@ -24,7 +24,7 @@ In this documentation article, we're going to use an [official .NET Docker image
 
 **.NET Application:** In this topic we'll run a sample .NET 10 application. You can download it from [here](/viewer/net/_sample_files/getting-started/how-to-run-in-docker/DemoApp.zip). Alternatively, you can use your own application based on the code snippets provided below.
 
-{{< tabs "demo-app">}}
+{{< tabs "using-docker-demo-app">}}
 {{< tab "DemoApp.csproj" >}}  
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
@@ -100,7 +100,7 @@ This demo application references the [GroupDocs.Viewer](https://www.nuget.org/pa
 
 To create Docker image add a `Dockerfile` and a `.dockerignore` file to your project. 
 
-{{< tabs "dockerfile">}}
+{{< tabs "using-docker-dockerfile">}}
 {{< tab "Dockerfile" >}}  
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:10.0

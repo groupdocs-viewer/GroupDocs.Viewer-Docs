@@ -34,7 +34,7 @@ Enable the [SpreadsheetOptions.RenderHeadings](https://reference.groupdocs.com/v
 
 The following example demonstrates how to convert an Excel workbook to PDF and display row and column headings in the output PDF file:
 
-{{< tabs "render-headings">}}
+{{< tabs "rendering-headings">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -44,7 +44,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-headings.pdf");
     // Render row and column headings.
     viewOptions.SpreadsheetOptions.RenderHeadings = true;
     viewer.View(viewOptions);
@@ -61,7 +61,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-headings.pdf")
             ' Render row and column headings.
             viewOptions.SpreadsheetOptions.RenderHeadings = True
             viewer.View(viewOptions)
@@ -75,11 +75,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-headings.pdf" >}}  
 ```text
-Binary file (PDF, 85 KB)
+Binary file (PDF, 87 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHeadings/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHeadings/render-headings.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -89,7 +89,7 @@ Use the [SpreadsheetOptions.RenderGridLines](https://reference.groupdocs.com/net
 
 The following code example demonstrates how to convert an Excel workbook to PDF and display gridlines in the output PDF file:
 
-{{< tabs "render-grid-lines">}}
+{{< tabs "rendering-grid-lines">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -99,7 +99,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-grid-lines.pdf");
     // Render grid lines.
     viewOptions.SpreadsheetOptions.RenderGridLines = true;
     viewer.View(viewOptions);
@@ -116,7 +116,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-grid-lines.pdf")
             ' Render grid lines.
             viewOptions.SpreadsheetOptions.RenderGridLines = True
             viewer.View(viewOptions)
@@ -130,11 +130,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-grid-lines.pdf" >}}  
 ```text
-Binary file (PDF, 81 KB)
+Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderGridLines/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingGridLines/render-grid-lines.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -164,7 +164,7 @@ You can set the [TextOverflowMode](https://reference.groupdocs.com/viewer/net/gr
 
 The following example demonstrates how to set this option in code:
 
-{{< tabs "set-text-overflow-mode">}}
+{{< tabs "specify-text-overflow-mode">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -174,7 +174,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("set-text-overflow-mode.pdf");
     // Specify the AutoFitColumn mode.
     viewOptions.SpreadsheetOptions.TextOverflowMode = TextOverflowMode.AutoFitColumn;
     viewer.View(viewOptions);
@@ -191,7 +191,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("set-text-overflow-mode.pdf")
             ' Specify the AutoFitColumn mode.
             viewOptions.SpreadsheetOptions.TextOverflowMode = TextOverflowMode.AutoFitColumn
             viewer.View(viewOptions)
@@ -205,11 +205,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "set-text-overflow-mode.pdf" >}}  
 ```text
-Binary file (PDF, 80 KB)
+Binary file (PDF, 82 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SetTextOverflowMode/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyTextOverflowMode/set-text-overflow-mode.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -221,7 +221,7 @@ The example below demonstrates how to set this option in code. The rows **20** a
 
 ![Hidden rows and columns in a worksheet](/viewer/net/images/rendering-basics/render-spreadsheets/excel-hidden-columns-and-rows.png)
 
-{{< tabs "render-hidden-rows-and-columns">}}
+{{< tabs "rendering-hidden-rows-and-columns">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -231,7 +231,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-hidden-rows-and-columns.pdf");
     // Enable rendering hidden rows and columns.
     viewOptions.SpreadsheetOptions.RenderHiddenRows = true;
     viewOptions.SpreadsheetOptions.RenderHiddenColumns = true;
@@ -249,7 +249,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-hidden-rows-and-columns.pdf")
             ' Enable rendering hidden rows and columns.
             viewOptions.SpreadsheetOptions.RenderHiddenRows = True
             viewOptions.SpreadsheetOptions.RenderHiddenColumns = True
@@ -264,11 +264,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-hidden-rows-and-columns.pdf" >}}  
 ```text
-Binary file (PDF, 81 KB)
+Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenRowsAndColumns/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenRowsAndColumns/render-hidden-rows-and-columns.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -280,7 +280,7 @@ If your spreadsheet file contains hidden worksheets, enable the [ViewOptions.Ren
 
 The following example demonstrates how to set this option in code:
 
-{{< tabs "render-hidden-pages">}}
+{{< tabs "rendering-hidden-pages">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -290,7 +290,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-hidden-pages.pdf");
     // Enable rendering hidden pages.
     viewOptions.RenderHiddenPages = true;
     viewer.View(viewOptions);
@@ -307,7 +307,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-hidden-pages.pdf")
             ' Enable rendering hidden pages.
             viewOptions.RenderHiddenPages = True
             viewer.View(viewOptions)
@@ -321,11 +321,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-hidden-pages.pdf" >}}  
 ```text
-Binary file (PDF, 83 KB)
+Binary file (PDF, 85 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderHiddenPages/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingHiddenPages/render-hidden-pages.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -333,7 +333,7 @@ Binary file (PDF, 83 KB)
 
 GroupDocs.Viewer supports the [SpreadsheetOptions.SkipEmptyRows](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/properties/skipemptyrows) and [SpreadsheetOptions.SkipEmptyColumns](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/spreadsheetoptions/properties/skipemptycolumns) properties that allow you to skip blank rows and columns when you convert your spreadsheet file to HTML, PDF, or image format.
 
-{{< tabs "skip-empty-rows-and-columns">}}
+{{< tabs "specify-skipping-empty-rows-and-columns">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -343,7 +343,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("invoice.xlsx"))
 {
     // Convert the spreadsheet to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("skip-empty-rows-and-columns.pdf");
     // Enable skipping blank rows and columns.
     viewOptions.SpreadsheetOptions.SkipEmptyRows = true;
     viewOptions.SpreadsheetOptions.SkipEmptyColumns = true;
@@ -361,7 +361,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
             ' Convert the spreadsheet to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("skip-empty-rows-and-columns.pdf")
             ' Enable skipping blank rows and columns.
             viewOptions.SpreadsheetOptions.SkipEmptyRows = True
             viewOptions.SpreadsheetOptions.SkipEmptyColumns = True
@@ -376,11 +376,11 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "skip-empty-rows-and-columns.pdf" >}}  
 ```text
-Binary file (PDF, 80 KB)
+Binary file (PDF, 82 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SkipEmptyRowsAndColumns/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifySkippingEmptyRowsAndColumns/skip-empty-rows-and-columns.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -388,7 +388,7 @@ Binary file (PDF, 80 KB)
 
 Cell comments are rendered by default: the [ViewOptions.RenderComments](https://reference.groupdocs.com/viewer/net/groupdocs.viewer.options/baseviewoptions/properties/rendercomments) property is `true` unless you change it. The example below sets it explicitly; set it to `false` to hide the comments when you render your spreadsheet in HTML, PDF, PNG, or JPEG format.
 
-{{< tabs "render-comments">}}
+{{< tabs "rendering-comments">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -431,13 +431,13 @@ End Module
 `with_comments.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/with_comments.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "render-comments.zip" >}}  
+{{< tab "rendering-comments.zip" >}}  
 ```text
 output_1.png (25 KB)
-output_2.png (101 KB)
+output_2.png (103 KB)
 output_3.png (30 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderComments/render-comments.zip)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/RenderingComments/rendering-comments.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -447,7 +447,7 @@ Use the [SpreadsheetOptions.LeftMargin, RightMargin, TopMargin and BottomMargin]
 
 The following code example demonstrates how to convert an Excel workbook to PDF and set optional margins for worksheets in the output PDF file:
 
-{{< tabs "set-worksheet-margins">}}
+{{< tabs "specify-worksheet-margins">}}
 {{< tab "C#" >}}
 ```csharp
 using GroupDocs.Viewer;
@@ -456,7 +456,7 @@ using GroupDocs.Viewer.Options;
 
 using (var viewer = new Viewer("invoice.xlsx"))
 {
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("set-worksheet-margins.pdf");
 	
     // Set margins for worksheets in the output pdf pages
     viewOptions.SpreadsheetOptions.LeftMargin = 0;
@@ -477,7 +477,7 @@ Imports GroupDocs.Viewer.Options
 Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("invoice.xlsx")
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("set-worksheet-margins.pdf")
         
             ' Set margins for worksheets in the output pdf pages
             viewOptions.SpreadsheetOptions.LeftMargin = 0
@@ -496,10 +496,10 @@ End Module
 `invoice.xlsx` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-spreadsheets/specify-rendering-options/invoice.xlsx) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "set-worksheet-margins.pdf" >}}  
 ```text
-Binary file (PDF, 81 KB)
+Binary file (PDF, 83 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SetWorksheetMargins/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-spreadsheets/specify-rendering-options/SpecifyWorksheetMargins/set-worksheet-margins.pdf)
 {{< /tab >}}
 {{< /tabs >}}

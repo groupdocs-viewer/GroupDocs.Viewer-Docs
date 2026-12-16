@@ -30,8 +30,10 @@ To convert an NSF file to HTML, call the [HtmlViewOptions.ForEmbeddedResources](
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
    // Create an HTML file.
     var viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html");
@@ -47,7 +49,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
             Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("output.html")
             viewer.View(viewOptions)
@@ -56,16 +61,10 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "output.html" >}}  
-```text
-HTML file (278 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfToHtml/output.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -79,8 +78,10 @@ Create a [PdfViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create a PDF file.
     var viewOptions = new PdfViewOptions("output.pdf");
@@ -96,7 +97,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Create a PDF file.
             Dim viewOptions = New PdfViewOptions("output.pdf")
             viewer.View(viewOptions)
@@ -105,16 +109,10 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "output.pdf" >}}  
-```text
-Binary file (PDF, 398 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfToPdf/output.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -128,8 +126,10 @@ Create a [PngViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Convert the NSF file to PNG.
     // {0} is replaced with the page numbers in the output image names.
@@ -149,7 +149,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Convert the NSF file to PNG.
             ' {0} is replaced with the page numbers in the output image names.
             Dim viewOptions = New PngViewOptions("output_{0}.png")
@@ -162,17 +165,10 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "render-nsf-to-png.zip" >}}  
-```text
-output_1.png (44 KB)
-output_2.png (110 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfToPng/render-nsf-to-png.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -186,8 +182,10 @@ Create a [JpgViewOptions](https://reference.groupdocs.com/viewer/net/groupdocs.v
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Convert the NSF file to JPEG.
     // {0} is replaced with the page numbers in the output image names.
@@ -207,7 +205,10 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Convert the NSF file to JPEG.
             ' {0} is replaced with the page numbers in the output image names.
             Dim viewOptions = New JpgViewOptions("output_{0}.jpg")
@@ -220,17 +221,10 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "render-nsf-to-jpg.zip" >}}  
-```text
-output_1.jpg (39 KB)
-output_2.jpg (83 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfToJpg/render-nsf-to-jpg.zip)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -255,11 +249,13 @@ The following example demonstrates how to specify the maximum number of items to
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html");
     // Specify the maximum items to render.
     viewOptions.MailStorageOptions.MaxItems = 20;
     viewer.View(viewOptions);
@@ -274,9 +270,12 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-max-items_{0}.html")
             ' Specify the maximum items to render.
             viewOptions.MailStorageOptions.MaxItems = 20
             viewer.View(viewOptions)
@@ -285,16 +284,10 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "p_1.html" >}}  
-```text
-HTML file (278 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfWithMaxItems/p_1.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -317,11 +310,13 @@ The following code sample filters messages in an NSF file before rendering this 
 using GroupDocs.Viewer;
 using GroupDocs.Viewer.Options;
 // ...
+string nsfFilePath = "your.nsf";
+if(!System.IO.File.Exists(nsfFilePath)){ return;}
 
-using (var viewer = new Viewer("sample.nsf"))
+using (var viewer = new Viewer(nsfFilePath))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-filters_{0}.html");
     // Set filters.
     viewOptions.MailStorageOptions.TextFilter = "Viewer";
     viewOptions.MailStorageOptions.AddressFilter = "groupdocs@mail.com";
@@ -337,9 +332,12 @@ Imports GroupDocs.Viewer.Options
 
 Module Program
     Sub Main(args As String())
-        Using viewer = New Viewer("sample.nsf")
+        Dim nsfFilePath As String = "your.nsf"
+        If Not System.IO.File.Exists(nsfFilePath) Then Return
+
+        Using viewer = New Viewer(nsfFilePath)
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-nsf-with-filters_{0}.html")
             ' Set filters.
             viewOptions.MailStorageOptions.TextFilter = "Viewer"
             viewOptions.MailStorageOptions.AddressFilter = "groupdocs@mail.com"
@@ -349,15 +347,9 @@ Module Program
 End Module
 ```
 {{< /tab >}}
-{{< tab "sample.nsf" >}}
+{{< tab "your.nsf" >}}
 {{< tab-text >}}
-`sample.nsf` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-lotus-notes-files/sample.nsf) to download it.
+This example does not include an NSF sample file. Use your own NSF file to run and test the code.
 {{< /tab-text >}}
-{{< /tab >}}
-{{< tab "p_1.html" >}}  
-```text
-HTML file (32 KB)
-```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-lotus-notes-files/RenderNsfWithFilters/p_1.html)
 {{< /tab >}}
 {{< /tabs >}}

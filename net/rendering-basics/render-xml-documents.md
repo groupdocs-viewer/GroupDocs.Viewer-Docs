@@ -90,6 +90,12 @@ By default GroupDocs.Viewer uses it. But there is a possibility to override this
 {{< tabs "load-xml-with-encoding">}}
 {{< tab "C#" >}}
 ```csharp
+var xmlContent = "";
+if (string.IsNullOrEmpty(xmlContent))
+{
+    return;
+}
+
 LoadOptions loadOpts = new LoadOptions(FileType.XML);
 loadOpts.Encoding = System.Text.Encoding.ASCII;
 using (Viewer viewer = new Viewer(xmlContent, loadOpts))
@@ -100,6 +106,11 @@ using (Viewer viewer = new Viewer(xmlContent, loadOpts))
 {{< /tab >}}
 {{< tab "VB.NET">}}
 ```vb
+Dim xmlContent As String = ""
+If String.IsNullOrEmpty(xmlContent) Then
+    Return
+End If
+
 Dim loadOpts As LoadOptions = New LoadOptions(FileType.XML)
 loadOpts.Encoding = System.Text.Encoding.ASCII
 Using viewer As New Viewer(xmlContent, loadOpts)
@@ -300,10 +311,10 @@ End Using
 {{< /tab >}}
 {{< tab "render-xml-to-images.zip" >}}  
 ```text
-page-1.jpeg (130 KB)
-page-1.png (84 KB)
-page-2.jpeg (15 KB)
-page-2.png (12 KB)
+page-1.jpeg (127 KB)
+page-1.png (67 KB)
+page-2.jpeg (22 KB)
+page-2.png (11 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-xml-documents/RenderXmlToImages/render-xml-to-images.zip)
 {{< /tab >}}

@@ -181,16 +181,16 @@ End Module
 {{< /tab >}}
 {{< tab "render-outlook-to-png.zip" >}}  
 ```text
-output_1.png (53 KB)
-output_10.png (58 KB)
-output_11.png (39 KB)
-output_12.png (55 KB)
-output_13.png (19 KB)
-output_2.png (48 KB)
-output_3.png (52 KB)
-output_4.png (49 KB)
-output_5.png (52 KB)
-output_6.png (48 KB)
+output_1.png (54 KB)
+output_10.png (60 KB)
+output_11.png (41 KB)
+output_12.png (57 KB)
+output_13.png (20 KB)
+output_2.png (50 KB)
+output_3.png (54 KB)
+output_4.png (51 KB)
+output_5.png (54 KB)
+output_6.png (50 KB)
 [TRUNCATED] (13 files total)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookToPng/render-outlook-to-png.zip)
@@ -253,7 +253,7 @@ output_10.jpg (47 KB)
 output_11.jpg (34 KB)
 output_12.jpg (45 KB)
 output_13.jpg (21 KB)
-output_2.jpg (39 KB)
+output_2.jpg (40 KB)
 output_3.jpg (43 KB)
 output_4.jpg (40 KB)
 output_5.jpg (43 KB)
@@ -373,7 +373,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("sample.pst"))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-specific-folder_{0}.html");
     // Render messages from the "Inbox" folder and its subfolders.
     viewOptions.OutlookOptions.Folder = "Inbox";
     // Render messages from a specific subfolder in the "Inbox" folder.
@@ -392,7 +392,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("sample.pst")
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-specific-folder_{0}.html")
             ' Render messages from the "Inbox" folder and its subfolders.
             viewOptions.OutlookOptions.Folder = "Inbox"
             ' Render messages from a specific subfolder in the "Inbox" folder.
@@ -408,11 +408,11 @@ End Module
 `sample.pst` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-outlook-data-files/sample.pst) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "p_1.html" >}}  
+{{< tab "render-outlook-specific-folder_1.html" >}}  
 ```text
 HTML file (34 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookSpecificFolder/p_1.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookSpecificFolder/render-outlook-specific-folder_1.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -432,7 +432,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("sample.pst"))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-with-max-items_{0}.html");
     // Specify the maximum number of folder items.
     viewOptions.OutlookOptions.MaxItemsInFolder = 30;
     viewer.View(viewOptions);
@@ -449,7 +449,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("sample.pst")
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-with-max-items_{0}.html")
             ' Specify the maximum number of folder items.
             viewOptions.OutlookOptions.MaxItemsInFolder = 30
             viewer.View(viewOptions)
@@ -463,11 +463,11 @@ End Module
 `sample.pst` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-outlook-data-files/sample.pst) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "p_1.html" >}}  
+{{< tab "render-outlook-with-max-items_1.html" >}}  
 ```text
 HTML file (98 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookWithMaxItems/p_1.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookWithMaxItems/render-outlook-with-max-items_1.html)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -494,7 +494,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("sample.pst"))
 {
     // Create an HTML file.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources();
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-with-filters_{0}.html");
     // Set filters.
     viewOptions.OutlookOptions.TextFilter = "invoice";
     viewOptions.OutlookOptions.AddressFilter = "northwindroasters.example";
@@ -512,7 +512,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("sample.pst")
             ' Create an HTML file.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources()
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-outlook-with-filters_{0}.html")
             ' Set filters.
             viewOptions.OutlookOptions.TextFilter = "invoice"
             viewOptions.OutlookOptions.AddressFilter = "northwindroasters.example"
@@ -527,10 +527,10 @@ End Module
 `sample.pst` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-outlook-data-files/sample.pst) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "p_1.html" >}}  
+{{< tab "render-outlook-with-filters_1.html" >}}  
 ```text
 HTML file (132 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookWithFilters/p_1.html)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-outlook-data-files/RenderOutlookWithFilters/render-outlook-with-filters_1.html)
 {{< /tab >}}
 {{< /tabs >}}

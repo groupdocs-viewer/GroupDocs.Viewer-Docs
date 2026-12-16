@@ -47,7 +47,7 @@ using (var viewer = new Viewer("sample.epub"))
 {
     // Create an HTML file for each document page.
     // {0} is replaced with the current page number in the file name.
-    var viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html");
+    var viewOptions = HtmlViewOptions.ForEmbeddedResources("render-ebook-to-html_{0}.html");
     viewer.View(viewOptions);
 }
 ```
@@ -63,7 +63,7 @@ Module Program
         Using viewer = New Viewer("sample.epub")
             ' Create an HTML file for each document page.
             ' {0} is replaced with the current page number in the file name.
-            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("page_{0}.html")
+            Dim viewOptions = HtmlViewOptions.ForEmbeddedResources("render-ebook-to-html_{0}.html")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -77,12 +77,12 @@ End Module
 {{< /tab >}}
 {{< tab "render-ebook-to-html.zip" >}}  
 ```text
-page_1.html (53 KB)
-page_2.html (735 KB)
-page_3.html (388 KB)
-page_4.html (732 KB)
-page_5.html (736 KB)
-page_6.html (395 KB)
+render-ebook-to-html_1.html (53 KB)
+render-ebook-to-html_2.html (735 KB)
+render-ebook-to-html_3.html (388 KB)
+render-ebook-to-html_4.html (732 KB)
+render-ebook-to-html_5.html (736 KB)
+render-ebook-to-html_6.html (395 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-ebooks/RenderEbookToHtml/render-ebook-to-html.zip)
 {{< /tab >}}
@@ -108,7 +108,7 @@ using (var viewer = new Viewer("sample.epub"))
     // Create an HTML file for each document page.
     // Specify the HTML file names and location of external resources.
     // {0} and {1} are replaced with the current page number and resource name, respectively.
-    var viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
+    var viewOptions = HtmlViewOptions.ForExternalResources("render-ebook-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}");
     viewer.View(viewOptions);
 }
 ```
@@ -125,7 +125,7 @@ Module Program
             ' Create an HTML file for each document page.
             ' Specify the HTML file names and location of external resources.
             ' {0} and {1} are replaced with the current page number and resource name, respectively.
-            Dim viewOptions = HtmlViewOptions.ForExternalResources("page_{0}.html", "page_{0}/resource_{0}_ {1}", "page_{0}/resource_{0}_{1}")
+            Dim viewOptions = HtmlViewOptions.ForExternalResources("render-ebook-to-html-external_{0}.html", "page_{0}/resource_{0}_{1}", "page_{0}/resource_{0}_{1}")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -139,16 +139,16 @@ End Module
 {{< /tab >}}
 {{< tab "render-ebook-to-html-external.zip" >}}  
 ```text
-page_1.html (2 KB)
 page_1/resource_1_f.woff (11 KB)
 page_1/resource_1_f1.woff (18 KB)
 page_1/resource_1_i.png (7 KB)
 page_1/resource_1_s.css (3 KB)
-page_2.html (4 KB)
 page_2/resource_2_f.woff (13 KB)
 page_2/resource_2_f1.woff (20 KB)
 page_2/resource_2_i.png (513 KB)
 page_2/resource_2_s.css (3 KB)
+page_3/resource_3_f.woff (20 KB)
+page_3/resource_3_f1.woff (11 KB)
 [TRUNCATED] (30 files total)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-ebooks/RenderEbookToHtmlExternal/render-ebook-to-html-external.zip)

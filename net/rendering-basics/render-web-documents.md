@@ -47,7 +47,7 @@ using (var viewer = new Viewer("groupdocs-documentation.mhtml"))
 {
     // Create a PDF file for the document.
     // Specify the PDF file name.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-web-to-pdf.pdf");
     viewer.View(viewOptions);
 }
 ```
@@ -63,7 +63,7 @@ Module Program
         Using viewer = New Viewer("groupdocs-documentation.mhtml")
             ' Create a PDF file for the document.
             ' Specify the PDF file name.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-web-to-pdf.pdf")
             viewer.View(viewOptions)
         End Using
     End Sub
@@ -75,11 +75,11 @@ End Module
 `groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-web-to-pdf.pdf" >}}  
 ```text
 Binary file (PDF, 46 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebToPdf/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebToPdf/render-web-to-pdf.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -128,8 +128,8 @@ End Module
 {{< /tab >}}
 {{< tab "render-web-to-png.zip" >}}  
 ```text
-output_1.png (27 KB)
-output_2.png (25 KB)
+output_1.png (40 KB)
+output_2.png (35 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebToPng/render-web-to-png.zip)
 {{< /tab >}}
@@ -180,8 +180,8 @@ End Module
 {{< /tab >}}
 {{< tab "render-web-to-jpg.zip" >}}  
 ```text
-output_1.jpg (43 KB)
-output_2.jpg (36 KB)
+output_1.jpg (49 KB)
+output_2.jpg (42 KB)
 ```
 [Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebToJpg/render-web-to-jpg.zip)
 {{< /tab >}}
@@ -353,7 +353,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("groupdocs-documentation.mhtml"))
 {
     // Convert the document to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-web-with-margins.pdf");
     // Specify the size of page margins in points.
     viewOptions.WebDocumentOptions.LeftMargin = 40;
     viewOptions.WebDocumentOptions.RightMargin = 40;
@@ -373,7 +373,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("groupdocs-documentation.mhtml")
             ' Convert the document to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-web-with-margins.pdf")
             ' Specify the size of page margins in points.
             viewOptions.WebDocumentOptions.LeftMargin = 40
             viewOptions.WebDocumentOptions.RightMargin = 40
@@ -390,11 +390,11 @@ End Module
 `groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-web-with-margins.pdf" >}}  
 ```text
 Binary file (PDF, 46 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebWithMargins/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebWithMargins/render-web-with-margins.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
@@ -414,7 +414,7 @@ using GroupDocs.Viewer.Options;
 using (var viewer = new Viewer("groupdocs-documentation.mhtml"))
 {
     // Convert the document to PDF.
-    var viewOptions = new PdfViewOptions("output.pdf");
+    var viewOptions = new PdfViewOptions("render-web-with-page-size.pdf");
     // Specify the page size.
     viewOptions.WebDocumentOptions.PageSize = PageSize.A3;
     viewer.View(viewOptions);
@@ -431,7 +431,7 @@ Module Program
     Sub Main(args As String())
         Using viewer = New Viewer("groupdocs-documentation.mhtml")
             ' Convert the document to PDF.
-            Dim viewOptions = New PdfViewOptions("output.pdf")
+            Dim viewOptions = New PdfViewOptions("render-web-with-page-size.pdf")
             ' Specify the page size.
             viewOptions.WebDocumentOptions.PageSize = PageSize.A3
             viewer.View(viewOptions)
@@ -445,11 +445,11 @@ End Module
 `groupdocs-documentation.mhtml` is the sample file used in this example. Click [here](/viewer/net/_sample_files/rendering-basics/render-web-documents/groupdocs-documentation.mhtml) to download it.
 {{< /tab-text >}}
 {{< /tab >}}
-{{< tab "output.pdf" >}}  
+{{< tab "render-web-with-page-size.pdf" >}}  
 ```text
-Binary file (PDF, 45 KB)
+Binary file (PDF, 46 KB)
 ```
-[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebWithPageSize/output.pdf)
+[Download full output](/viewer/net/_output_files/rendering-basics/render-web-documents/RenderWebWithPageSize/render-web-with-page-size.pdf)
 {{< /tab >}}
 {{< /tabs >}}
 
